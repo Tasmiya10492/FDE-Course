@@ -237,6 +237,9 @@ def confirm_create_ticket(
                 ),
             ).fetchone()
 
+            if row is None:
+                raise RuntimeError("Ticket creation did not return a database row.")
+
             ticket_id, status, created_at = row
 
             connection.execute(
