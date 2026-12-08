@@ -130,8 +130,8 @@ def test_ask_employee_success():
     assert response.json() == EXPECTED_ANSWER
     mock_ask.assert_called_once_with(
         question="What factors determine annual leave?",
-        tenant_id="main",
-        user_roles=["employee"],
+        tenant_id="tenant_a",
+        user_roles=["Employee"],
         limit=5,
     )
     assert response.headers.get("X-Request-ID")
@@ -151,8 +151,8 @@ def test_ask_hr_success():
     assert response.status_code == 200
     mock_ask.assert_called_once_with(
         question="What is the disciplinary procedure?",
-        tenant_id="main",
-        user_roles=["HR administrator"],
+        tenant_id="tenant_a",
+        user_roles=["HR"],
         limit=5,
     )
 

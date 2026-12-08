@@ -426,10 +426,10 @@ def get_api_identity(
     provided_key = api_key or ""
 
     if secrets.compare_digest(provided_key, employee_key):
-        return "main", ["employee"]
+        return "tenant_a", ["Employee"]
 
     if secrets.compare_digest(provided_key, hr_key):
-        return "main", ["HR administrator"]
+        return "tenant_a", ["HR"]
 
     raise HTTPException(
         status_code=401,
