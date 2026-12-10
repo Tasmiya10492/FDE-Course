@@ -29,6 +29,14 @@ class Settings(BaseSettings):
     employee_api_key: str = ""
     hr_api_key: str = ""
 
+    # Optional Microsoft Entra ID authentication settings.
+    entra_enabled: bool = False
+    entra_client_id: str = ""
+    entra_client_secret: str = ""
+    entra_tenant_id: str = ""
+    entra_redirect_uri: str = "http://localhost:8000/auth/entra/callback"
+    entra_api_audience: str = ""
+
     # Explicit comma-separated origins allowed to call the API.
     # Empty means no cross-origin browser access is allowed.
     cors_allowed_origins: str = ""
