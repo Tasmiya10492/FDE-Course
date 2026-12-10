@@ -29,7 +29,7 @@ WRONG_PRIVATE_KEY = rsa.generate_private_key(
 @pytest.fixture
 def entra_settings():
     return Settings(
-        _env_file=None,
+        _env_file=None,  # pyright: ignore[reportCallIssue]
         database_url="postgresql://test:test@localhost:5433/testdb",
         entra_enabled=True,
         entra_tenant_id=TENANT_ID,
@@ -120,7 +120,7 @@ def test_wrong_signature_is_rejected(entra_settings):
 
 def test_entra_authentication_disabled_is_rejected():
     settings = Settings(
-        _env_file=None,
+        _env_file=None,  # pyright: ignore[reportCallIssue]
         database_url="postgresql://test:test@localhost:5433/testdb",
     )
 

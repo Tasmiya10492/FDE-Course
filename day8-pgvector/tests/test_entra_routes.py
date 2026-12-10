@@ -15,7 +15,7 @@ OBJECT_ID = "33333333-3333-4333-8333-333333333333"
 @pytest.fixture
 def entra_settings():
     return Settings(
-        _env_file=None,
+        _env_file=None,  # pyright: ignore[reportCallIssue]
         database_url="postgresql://test:test@localhost:5433/testdb",
         entra_enabled=True,
         entra_tenant_id=TENANT_ID,

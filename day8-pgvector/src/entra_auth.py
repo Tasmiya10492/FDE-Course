@@ -64,6 +64,9 @@ def validate_access_token(
         except jwt.PyJWTError as exc:
             raise EntraAuthenticationError("Unable to obtain a trusted signing key") from exc
 
+    if signing_key is None:
+        raise EntraAuthenticationError("Unable to obtain a trusted signing key")
+
     try:
         claims = jwt.decode(
             token,
