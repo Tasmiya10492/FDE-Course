@@ -20,6 +20,7 @@ ROLE_PERMISSIONS = {
         "records:read_own",
         "records:read_any",
         "documents:upload",
+        "warehouse:read_approved",
     },
 }
 

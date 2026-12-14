@@ -106,3 +106,45 @@ def test_invalid_cors_origins_are_rejected(origin):
 
     with pytest.raises(ValueError, match="Invalid CORS origin"):
         _ = settings.cors_origins
+
+
+def test_mcp_audit_secret_defaults_to_empty():
+    """Allow local development without enabling audit pseudonymization."""
+    settings = settings_without_env_file(
+        database_url="postgresql://test:test@localhost:5433/testdb",
+    )
+
+    assert settings.mcp_audit_hmac_secret == ""
+
+
+def test_mcp_audit_secret_can_be_configured():
+    """Load a dedicated audit secret from application configuration."""
+    configured_value = "-".join(["unit", "test", "key"])
+
+    settings = settings_without_env_file(
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        mcp_audit_hmac_secret=configured_value,
+    )
+
+    assert settings.mcp_audit_hmac_secret == configured_value
+
+
+def test_mcp_resource_url_defaults_to_localhost():
+    """Use the local HTTP MCP URL when no deployment URL is configured."""
+    settings = settings_without_env_file(
+        database_url="postgresql://test:test@localhost:5433/testdb",
+    )
+
+    assert settings.entra_mcp_resource_url == "http://localhost:8001"
+
+
+def test_mcp_resource_url_can_be_configured():
+    """Allow the HTTP MCP resource URL to change for deployment."""
+    configured_url = "https://mcp.example.com"
+
+    settings = settings_without_env_file(
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        entra_mcp_resource_url=configured_url,
+    )
+
+    assert settings.entra_mcp_resource_url == configured_url

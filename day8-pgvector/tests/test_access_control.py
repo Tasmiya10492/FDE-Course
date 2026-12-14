@@ -3,7 +3,7 @@
 from typing import cast
 
 import pytest
-from src.access_control import validate_access_context
+from src.access_control import has_permission, validate_access_context
 
 
 def test_valid_access_context() -> None:
@@ -35,3 +35,27 @@ def test_rejects_non_string_role() -> None:
 
     with pytest.raises(ValueError, match="non-empty"):
         validate_access_context("tenant_a", invalid_roles)
+
+
+def test_hr_administrator_can_read_approved_warehouse_data():
+    user = {"id": "user-1", "role": "hr_administrator"}
+
+    assert has_permission(user, "warehouse:read_approved")
+
+
+def test_employee_cannot_read_approved_warehouse_data():
+    user = {"id": "user-2", "role": "employee"}
+
+    assert not has_permission(user, "warehouse:read_approved")
+
+
+def test_line_manager_cannot_read_approved_warehouse_data():
+    user = {"id": "user-3", "role": "line_manager"}
+
+    assert not has_permission(user, "warehouse:read_approved")
+
+
+def test_unknown_role_cannot_read_approved_warehouse_data():
+    user = {"id": "user-4", "role": "super_admin"}
+
+    assert not has_permission(user, "warehouse:read_approved")

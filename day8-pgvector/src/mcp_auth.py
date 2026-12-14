@@ -1,0 +1,108 @@
+"""Microsoft Entra authentication for governed MCP tools."""
+
+import asyncio
+from dataclasses import dataclass
+from uuid import UUID
+
+from mcp.server.auth.middleware.auth_context import get_access_token
+from mcp.server.auth.provider import AccessToken
+
+from src.database import get_connection
+from src.entra_auth import (
+    EntraAuthenticationError,
+    get_entra_settings,
+    validate_access_token,
+)
+
+
+class MCPAuthenticationError(Exception):
+    """Raised when an MCP caller cannot be authenticated or mapped."""
+
+
+@dataclass(frozen=True)
+class AuthenticatedMCPUser:
+    """Minimal trusted identity used by governed MCP tools."""
+
+    user_id: UUID
+    tenant_id: UUID
+    object_id: UUID
+    role: str
+
+
+class EntraTokenVerifier:
+    """Validate Entra access tokens for the MCP HTTP transport."""
+
+    async def verify_token(self, token: str) -> AccessToken | None:
+        """Return an MCP access token only when Entra validation succeeds."""
+        try:
+            settings = get_entra_settings()
+
+            # Run network-backed token validation outside the event loop.
+            claims = await asyncio.to_thread(
+                validate_access_token,
+                token,
+                settings=settings,
+            )
+        except EntraAuthenticationError:
+            return None
+
+        client_id = claims.get("azp") or claims.get("appid") or settings.entra_client_id
+
+        raw_scopes = claims.get("scp", "")
+        scopes = raw_scopes.split() if isinstance(raw_scopes, str) else []
+
+        return AccessToken(
+            token=token,
+            client_id=client_id,
+            scopes=scopes,
+            expires_at=int(claims["exp"]),
+            resource=settings.entra_api_audience,
+            subject=claims["oid"],
+            claims=claims,
+        )
+
+
+def get_authenticated_mcp_user() -> AuthenticatedMCPUser:
+    """Resolve the verified MCP caller to an existing HR application user."""
+    access_token = get_access_token()
+
+    if access_token is None:
+        raise MCPAuthenticationError("An authenticated MCP caller is required")
+
+    claims = access_token.claims
+
+    if not isinstance(claims, dict):
+        raise MCPAuthenticationError("Verified identity claims are unavailable")
+
+    try:
+        tenant_id = UUID(claims["tid"])
+        object_id = UUID(claims["oid"])
+    except (KeyError, TypeError, ValueError) as exc:
+        raise MCPAuthenticationError("The verified identity is incomplete") from exc
+
+    with get_connection() as connection:
+        row = connection.execute(
+            """
+            SELECT u.id, u.role
+            FROM entra_identities AS e
+            JOIN users AS u ON u.id = e.user_id
+            WHERE e.tenant_id = %s
+              AND e.object_id = %s
+            """,
+            (tenant_id, object_id),
+        ).fetchone()
+
+    if row is None:
+        raise MCPAuthenticationError("This Entra identity is not linked to an HR application user")
+
+    user_id, role = row
+
+    if role not in {"employee", "line_manager", "hr_administrator"}:
+        raise MCPAuthenticationError("The linked user's application role is invalid")
+
+    return AuthenticatedMCPUser(
+        user_id=user_id,
+        tenant_id=tenant_id,
+        object_id=object_id,
+        role=role,
+    )
