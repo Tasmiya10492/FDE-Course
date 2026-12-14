@@ -24,6 +24,7 @@ from starlette.middleware.sessions import SessionMiddleware
 from src.auth_routes import router as auth_router
 from src.config import PROJECT_ROOT, get_settings
 from src.database import check_connection
+from src.entra_routes import router as entra_router
 from src.rag_service import ask
 from src.record_routes import router as record_router
 from src.upload_routes import router as upload_router
@@ -264,6 +265,7 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
+app.include_router(entra_router)
 app.include_router(record_router)
 app.include_router(upload_router)
 

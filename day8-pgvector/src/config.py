@@ -25,9 +25,41 @@ class Settings(BaseSettings):
     # Secret used to sign browser session cookies.
     session_secret: str = ""
 
+    # Dedicated secret for pseudonymizing MCP audit identities.
+    mcp_audit_hmac_secret: str = ""
+
+    # Snowflake warehouse connection settings.
+    warehouse_backend: Literal["demo", "snowflake", "databricks"] = "demo"
+    snowflake_account: str = ""
+    snowflake_user: str = "DAY23_MCP_SERVICE"
+    snowflake_warehouse: str = "COMPUTE_WH"
+    snowflake_database: str = "DAY23_MCP_DEMO"
+    snowflake_schema: str = "RAW"
+    snowflake_role: str = "DAY23_MCP_READONLY"
+    snowflake_private_key_path: str = ""
+    snowflake_private_key_passphrase: str = ""
+
+    # Databricks SQL Warehouse OAuth M2M settings.
+    databricks_server_hostname: str = ""
+    databricks_http_path: str = ""
+    databricks_client_id: str = ""
+    databricks_client_secret: str = ""
+    databricks_catalog: str = "day23_demo"
+    databricks_schema: str = "raw"
+
     # API keys for trusted machine-to-machine callers.
     employee_api_key: str = ""
     hr_api_key: str = ""
+
+    # Optional Microsoft Entra ID authentication settings.
+    entra_enabled: bool = False
+    entra_client_id: str = ""
+    entra_client_secret: str = ""
+    entra_tenant_id: str = ""
+    entra_redirect_uri: str = "http://localhost:8000/auth/entra/callback"
+    entra_api_audience: str = ""
+    # Public resource URL identifying the governed HTTP MCP server.
+    entra_mcp_resource_url: str = "http://localhost:8001"
 
     # Explicit comma-separated origins allowed to call the API.
     # Empty means no cross-origin browser access is allowed.
