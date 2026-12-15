@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import Literal
 from urllib.parse import urlsplit
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Locate the .env file in the project root.
@@ -60,6 +61,10 @@ class Settings(BaseSettings):
     entra_api_audience: str = ""
     # Public resource URL identifying the governed HTTP MCP server.
     entra_mcp_resource_url: str = "http://localhost:8001"
+
+    # Local MCP authentication is strictly for development and testing.
+    local_mcp_auth_enabled: bool = False
+    local_mcp_auth_secret: SecretStr = SecretStr("")
 
     # Explicit comma-separated origins allowed to call the API.
     # Empty means no cross-origin browser access is allowed.

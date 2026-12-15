@@ -156,8 +156,11 @@ class JsonFormatter(logging.Formatter):
     """Format log records as JSON with PII redaction."""
 
     @staticmethod
-    def _safe_redact(value: str) -> str:
-        """Redact PII without allowing detector failures to break logging."""
+    def _safe_redact(value: str, logger_name: str = "") -> str:
+        """Redact application logs without recursively invoking Presidio."""
+        if logger_name.startswith(("presidio-analyzer", "presidio_analyzer")):
+            return "[PRESIDIO_INTERNAL_LOG]"
+
         try:
             return redact_pii(value)
         except Exception:
@@ -168,13 +171,16 @@ class JsonFormatter(logging.Formatter):
             "timestamp": datetime.now(UTC).isoformat(),
             "level": record.levelname,
             "logger": record.name,
-            "message": self._safe_redact(record.getMessage()),
+            "message": self._safe_redact(record.getMessage(), record.name),
             "request_id": getattr(record, "request_id", "startup"),
         }
 
         if record.exc_info:
             exception_text = self.formatException(record.exc_info)
-            log_data["exception"] = self._safe_redact(exception_text)
+            log_data["exception"] = self._safe_redact(
+                exception_text,
+                record.name,
+            )
 
         return json.dumps(log_data)
 

@@ -131,3 +131,133 @@ def test_invalid_database_role_is_rejected(monkeypatch):
 
     with pytest.raises(mcp_auth.MCPAuthenticationError, match="role is invalid"):
         mcp_auth.get_authenticated_mcp_user()
+
+
+LOCAL_SECRET = "day25-local-development-" + "secret-32chars"
+
+
+@pytest.fixture
+def local_settings():
+    """Provide isolated development settings for local JWT tests."""
+    return Settings(
+        _env_file=None,  # pyright: ignore[reportCallIssue]
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        environment="development",
+        local_mcp_auth_enabled=True,
+        local_mcp_auth_secret=LOCAL_SECRET,
+    )
+
+
+def create_local_token(**overrides):
+    """Create a short-lived signed JWT with valid default identity claims."""
+    import time
+
+    claims = {
+        "tid": TENANT_ID,
+        "oid": OBJECT_ID,
+        "iss": mcp_auth.LocalMCPTokenVerifier.ISSUER,
+        "aud": mcp_auth.LocalMCPTokenVerifier.AUDIENCE,
+        "iat": int(time.time()),
+        "exp": int(time.time()) + 300,
+    }
+    claims.update(overrides)
+
+    # Sign test tokens with the same fixed algorithm used by the verifier.
+    return mcp_auth.jwt.encode(claims, LOCAL_SECRET, algorithm="HS256")
+
+
+def test_local_verifier_accepts_valid_token(local_settings):
+    """Accept a correctly signed token with valid identity claims."""
+    verifier = mcp_auth.LocalMCPTokenVerifier(local_settings)
+    token = create_local_token()
+
+    result = asyncio.run(verifier.verify_token(token))
+
+    assert isinstance(result, AccessToken)
+    assert result.subject == OBJECT_ID
+    assert result.client_id == "fieldready-local-test-client"
+    assert result.scopes == ["mcp.read"]
+
+
+def test_local_verifier_rejects_tampered_token(local_settings):
+    """Reject a token whose signature has been modified."""
+    verifier = mcp_auth.LocalMCPTokenVerifier(local_settings)
+    token = create_local_token()
+    header, payload, signature = token.split(".")
+    tampered_token = f"{header}.{payload}.{('A' if signature[0] != 'A' else 'B')}{signature[1:]}"
+
+    result = asyncio.run(verifier.verify_token(tampered_token))
+
+    assert result is None
+
+
+def test_local_verifier_rejects_expired_token(local_settings):
+    """Reject tokens whose expiration time has passed."""
+    verifier = mcp_auth.LocalMCPTokenVerifier(local_settings)
+    token = create_local_token(exp=1)
+
+    result = asyncio.run(verifier.verify_token(token))
+
+    assert result is None
+
+
+@pytest.mark.parametrize(
+    ("claim", "value"),
+    [
+        ("iss", "http://localhost:9999/wrong-issuer"),
+        ("aud", "wrong-audience"),
+        ("tid", "not-a-uuid"),
+        ("oid", "not-a-uuid"),
+    ],
+)
+def test_local_verifier_rejects_invalid_claims(local_settings, claim, value):
+    """Reject tokens with an incorrect issuer, audience, or identity UUID."""
+    verifier = mcp_auth.LocalMCPTokenVerifier(local_settings)
+    token = create_local_token(**{claim: value})
+
+    result = asyncio.run(verifier.verify_token(token))
+
+    assert result is None
+
+
+def test_local_verifier_rejects_disabled_authentication():
+    """Prevent local authentication when its feature flag is disabled."""
+    settings = Settings(
+        _env_file=None,  # pyright: ignore[reportCallIssue]
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        environment="development",
+        local_mcp_auth_enabled=False,
+        local_mcp_auth_secret=LOCAL_SECRET,
+    )
+
+    with pytest.raises(ValueError, match="disabled"):
+        mcp_auth.LocalMCPTokenVerifier(settings)
+
+
+def test_local_verifier_rejects_production_environment():
+    """Never allow locally signed tokens in production."""
+    settings = Settings(
+        _env_file=None,  # pyright: ignore[reportCallIssue]
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        environment="production",
+        local_mcp_auth_enabled=True,
+        local_mcp_auth_secret=LOCAL_SECRET,
+    )
+
+    with pytest.raises(ValueError, match="production"):
+        mcp_auth.LocalMCPTokenVerifier(settings)
+
+
+def test_local_verifier_rejects_weak_secret():
+    weak_value = "too" + "-short"
+    """Require a sufficiently long secret before enabling local JWT auth."""
+    settings = Settings(
+        _env_file=None,  # pyright: ignore[reportCallIssue]
+        database_url="postgresql://test:test@localhost:5433/testdb",
+        environment="development",
+        local_mcp_auth_enabled=True,
+        local_mcp_auth_secret=weak_value,
+    )
+
+    with pytest.raises(ValueError, match="32 characters"):
+        mcp_auth.LocalMCPTokenVerifier(settings)

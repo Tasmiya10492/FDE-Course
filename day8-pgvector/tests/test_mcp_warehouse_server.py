@@ -111,3 +111,43 @@ def test_server_rejects_disabled_entra(monkeypatch):
 
     with pytest.raises(EntraAuthenticationError):
         create_warehouse_server()
+
+
+def test_server_uses_local_verifier_only_in_development(monkeypatch):
+    """Allow local JWT authentication only in explicitly enabled development."""
+    from src.mcp_auth import LocalMCPTokenVerifier
+
+    settings = Settings(
+        database_url="postgresql://test:test@localhost/test",
+        environment="development",
+        local_mcp_auth_enabled=True,
+        local_mcp_auth_secret="day25-local-development-" + "secret-32chars",
+        entra_mcp_resource_url="http://localhost:8001",
+    )
+
+    monkeypatch.setattr(
+        "src.mcp_warehouse_server.get_settings",
+        lambda: settings,
+    )
+
+    server = create_warehouse_server()
+
+    assert isinstance(server._token_verifier, LocalMCPTokenVerifier)
+
+
+def test_server_rejects_local_auth_outside_development(monkeypatch):
+    """Refuse local JWT authentication when environment is not development."""
+    settings = Settings(
+        database_url="postgresql://test:test@localhost/test",
+        environment="production",
+        local_mcp_auth_enabled=True,
+        local_mcp_auth_secret="day25-local-development-" + "secret-32chars",
+    )
+
+    monkeypatch.setattr(
+        "src.mcp_warehouse_server.get_settings",
+        lambda: settings,
+    )
+
+    with pytest.raises(ValueError, match="only in development"):
+        create_warehouse_server()

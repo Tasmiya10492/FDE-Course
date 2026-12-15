@@ -56,3 +56,24 @@ def test_logger_hides_message_if_redaction_fails():
     data = json.loads(output)
     assert "test.person@example.com" not in output
     assert data["message"] == "[LOG_CONTENT_REDACTED]"
+
+
+def test_presidio_internal_logs_do_not_trigger_redaction():
+    """Prevent recursive logging when Presidio reports internal messages."""
+    record = logging.LogRecord(
+        "presidio-analyzer",
+        logging.INFO,
+        __file__,
+        1,
+        "Fetching all recognizers for language en",
+        (),
+        None,
+    )
+
+    # The detector must not be called for Presidio's own internal logs.
+    with patch("src.main.redact_pii") as mock_redact:
+        output = JsonFormatter().format(record)
+
+    data = json.loads(output)
+    mock_redact.assert_not_called()
+    assert data["message"] == "[PRESIDIO_INTERNAL_LOG]"
