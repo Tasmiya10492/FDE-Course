@@ -160,3 +160,33 @@ def test_invalid_audit_input_is_rejected(
             platform,
             operation_id,
         )
+
+
+@pytest.mark.parametrize(
+    "unsafe_value",
+    ["person@example.com", "customer phone 9876543210", "HR Summary"],
+)
+def test_audit_rejects_free_form_query_names(
+    unsafe_value,
+    configured_audit_secret,
+):
+    """Prevent personal or free-form text from entering audit labels."""
+    with pytest.raises(mcp_audit.MCPAuditError, match="query name"):
+        mcp_audit.write_mcp_audit_event(
+            USER_ID,
+            unsafe_value,
+            "denied",
+        )
+
+
+def test_audit_rejects_free_form_platform(
+    configured_audit_secret,
+):
+    """Keep platform metadata restricted to safe identifiers."""
+    with pytest.raises(mcp_audit.MCPAuditError, match="platform"):
+        mcp_audit.write_mcp_audit_event(
+            USER_ID,
+            "hr_summary",
+            "success",
+            platform="user@example.com",
+        )

@@ -3,6 +3,7 @@
 import ollama
 
 from src.config import get_settings
+from src.pii_guard import redact_pii
 from src.retrieval import search_similar
 
 MAX_DISTANCE = 0.40
@@ -52,6 +53,9 @@ def ask(
     if not question or not question.strip():
         raise ValueError("Question cannot be empty")
 
+    # Redact personal information before retrieval and embedding generation.
+    question = redact_pii(question)
+
     # Step 1: Retrieve chunks while enforcing tenant and role permissions.
     results = search_similar(
         question=question,
@@ -68,6 +72,16 @@ def ask(
         relevant_chunks,
         max_context_tokens=max_context_tokens,
     )
+
+    # Sanitize passage text and source labels before model use and citation output.
+    relevant_chunks = [
+        {
+            **chunk,
+            "source": chunk["source"],
+            "content": redact_pii(str(chunk["content"])),
+        }
+        for chunk in relevant_chunks
+    ]
 
     # Step 4: Abstain when no usable evidence remains.
     if not relevant_chunks:
@@ -130,7 +144,8 @@ def ask(
         },
     )
 
-    answer = (response.message.content or "").strip()
+    # Remove personal information from the generated answer before returning it.
+    answer = redact_pii((response.message.content or "").strip())
 
     # Remove a redundant abstention sentence if useful information was provided.
     abstention_text = ABSTENTION_MESSAGE

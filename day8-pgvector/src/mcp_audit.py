@@ -2,12 +2,16 @@
 
 import hashlib
 import hmac
+import re
 from uuid import UUID, uuid4
 
 from psycopg.types.json import Jsonb
 
 from src.config import get_settings
 from src.database import get_connection
+
+# Audit labels must be simple identifiers, never free-form user text.
+SAFE_AUDIT_IDENTIFIER = re.compile(r"^[a-z][a-z0-9_]{0,49}$")
 
 
 class MCPAuditError(Exception):
@@ -43,10 +47,11 @@ def write_mcp_audit_event(
     if outcome not in {"success", "denied", "error", "cache_hit"}:
         raise MCPAuditError("Invalid MCP audit outcome")
 
-    if not query_name or len(query_name) > 100:
+    # Reject free-form values that could accidentally contain personal data.
+    if not isinstance(query_name, str) or not SAFE_AUDIT_IDENTIFIER.fullmatch(query_name):
         raise MCPAuditError("Invalid MCP query name")
 
-    if not platform or len(platform) > 50:
+    if not isinstance(platform, str) or not SAFE_AUDIT_IDENTIFIER.fullmatch(platform):
         raise MCPAuditError("Invalid MCP platform")
 
     if row_count < 0 or duration_ms < 0:

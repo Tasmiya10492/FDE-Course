@@ -1,0 +1,401 @@
+order_id,customer_name,customer_email,phone,country,order_date,amount,status,notes
+ORD-20021,Pavel Thistlewood,no-at-sign.example.com,+44 7700 900838,FR,2025-05-20,"£ 4,431.18",cancelled,
+ORD-10146,Orla Northcott  ,orla.northcott64@example.com,+1 555-0155,US,10/07/2025,3383.59,pending  ,"asked for ""express"" shipping"
+ORD-20056,Elio Ingram,elio.ingram51@example.com,+1 555-0112,US,25/06/2025,3486.30,paid?,
+ORD-10068,Cato Ingram,cato.ingram61@example.com,+91 00000 34324,IN,18 Sep 2025,4653,paid,leave at front desk
+ORD-10080,Lorn Stonebridge,lorn.stonebridge74@example.com,+44 7700 900961,DE,11 Dec 2025,"$1,092.41  ",shipped,"delivery window 9-12, weekdays"
+ORD-10007, Fenna Ingram,fenna.ingram20@example.com,+44 7700 900579,DE,30/01/2025,$89.66,pending  ,invoice needed
+ORD-10128,Imra Larkspur, imra.larkspur67@example.com,+1 555-0107,SG,04 Aug 2025,3957  ,Refunded,office address
+ORD-20009,Wren Pennywise,user@example.,,GB,2025-01-25,"£ 1,900.18",unknown,repeat customer
+ORD-10220,Orla Larkspur,Orla.larkspur29@example.com,+1 555-0136,US,06/02/2025,1694.66  ,refunded,no substitutions
+ORD-10271, Fenna Ravenhill ,fenna.ravenhill42@example.com,+44 7700 900503,GB,2025-09-29,1762.17  ,paid,"fragile, handle with care"
+ORD-10054,Alda Thistlewood,alda.thistlewood58@example.com,+91 00000 72709,IN,19 Jan 2025, £ 287.11,shipped,"fragile, handle with care"
+ORD-10125,Brenn Corvane,brenn.corvane77@example.com,+44 7700 900672,GB,08/06/2025,"$3,131.32",cancelled,no substitutions
+ORD-10139, Cato Northcott,CATO.NORTHCOTT38@EXAMPLE.COM,+91 00000 89901,IN,11/05/2025,"1,315.75  ",pending,invoice needed
+ORD-10186,Rhea Oakhurst,rhea.oakhurst1@example.com,+44 7700 900658,DE,2025-02-24,"$3,255.68",cancelled,no substitutions
+ORD-10168,Quin Larkspur,quin.larkspur55@example.com,+1 555-0178,US,23 Feb 2025,"€3,431.43",Refunded,office address
+ORD-10045,Wren Marlowe,wren.marlowe88@example.com,,FR,2025-09-17,"€1,733.83  ",shipped,invoice needed
+ORD-10257,Mira Bellweather,mira.bellweather57@example.com,,IN,17 Apr 2025,"1,064.26  ",refunded,"delivery window 9-12, weekdays"
+ORD-20046,Lorn Quillfeather,lorn.quillfeather11@example.com  ,+44 7700 900706,DE,20 Sep 2025,twelve,shipped  ,repeat customer
+ORD-10191,Vance Eastlake,vance.eastlake3@example.com,+1 555-0155,US,22/11/2025,1262,SHIPPED,second order this month
+ORD-10160, Xavi Stonebridge,xavi.stonebridge46@example.com,,GB,28/03/2025," £ 1,353.83",pending,no substitutions
+ORD-20048,Soren Fairbarn, soren.fairbarn11@example.com,,DE,11/04/2025,-9,refunded,"delivery window 9-12, weekdays"
+ORD-20016,Xavi Quillfeather,plainaddress,+44 7700 900570,FR,20250305,-12.50,delivered,second order this month
+ORD-10215,Xavi Oakhurst,xavi.oakhurst28@example.com,+91 00000 51521,IN,18 Apr 2025,3903.49,pending,"delivery window 9-12, weekdays"
+ORD-10157,Orla Ravenhill,ORLA.RAVENHILL34@EXAMPLE.COM,+44 7700 900792,GB,2025-04-07, €34.57,paid,"delivery window 9-12, weekdays"
+ORD-10006,Soren Marlowe, SOREN.MARLOWE30@EXAMPLE.COM,+1 555-0136,US,16/08/2025,"€2,254.20",refunded,
+ORD-10185,Lorn Fairbarn,LORN.FAIRBARN31@EXAMPLE.COM  ,+44 7700 900522,GB,30/04/2025, 2455.33,REFUNDED,
+ORD-10052,Pavel Ingram,pavel.ingram92@example.com,+44 7700 900632,FR,2025-09-13,"€2,053.39",cancelled,
+ORD-20024,Xavi Eastlake,xavi.eastlake35@example.com,+91 00000 41863,IN,29/02/2025,939,delivered,second order this month
+ORD-10014,Hale Marlowe,hale.marlowe36@example.com,,IN,01/03/2025," £ 2,810.39",pending,gift wrap
+ORD-10056,Cato Corvane,cato.corvane87@example.com,+1 555-0193,US,16/03/2025,465,refunded,second order this month
+ORD-10031,Rhea Thistlewood,RHEA.THISTLEWOOD4@EXAMPLE.COM,+91 00000 89391,IN,10/09/2025,134, pending,
+ORD-10017,Fenna Northcott  ,fenna.northcott70@example.com,+91 00000 21999,IN,18/11/2025, $215.78 ,shipped  ,invoice needed
+ORD-20036, Uma Bellweather ,uma.bellweather84@example.com,+1 555-0104,SG,"March 5, 2025","$2,110.28",pending,invoice needed
+ORD-10107, Mira Jessop,mira.jessop29@example.com,+44 7700 900761,DE,2025-03-25,4418.27,shipped,call before delivery
+ORD-10013,Pavel Grantley,pavel.grantley92@example.com,+91 00000 78520,IN,2025-01-07,4570,cancelled,
+ORD-10011, Soren Ingram,soren.ingram39@example.com,+44 7700 900741,GB,24 Jun 2025,"1,134.95",REFUNDED,call before delivery
+ORD-20014,Mira Stonebridge,user name@example.com,+44 7700 900321,FR,06/02/2025,"£ 2,149.78", Shipped,call before delivery
+ORD-20057,Kiva Pennywise,kiva.pennywise6@example.com,+1 555-0199,SG,29/04/2025,"1,824.96",shipped!,no substitutions
+ORD-10130,Uma Corvane,uma.corvane46@example.com,+44 7700 900740,DE,11 Jan 2025,2616  ,paid,invoice needed
+ORD-10147,Hale Stonebridge,hale.stonebridge59@example.com,+1 555-0192,SG,16/12/2025,"$1,203.45  ",CANCELLED,"asked for ""express"" shipping"
+ORD-10096,Fenna Kestrel,fenna.kestrel30@example.com,+44 7700 900934,FR,2025-09-29,"$1,692.63  ",paid,
+ORD-10116,Vance Eastlake,vance.eastlake23@example.com,+1 555-0106,SG,20 Sep 2025,4043,Paid  ,office address
+ORD-20030,Soren Holloway,soren.holloway63@example.com,+44 7700 900415,FR,2025-06-31,"$4,269.81",cancelled,"delivery window 9-12, weekdays"
+ORD-20018, Elio Stonebridge,"first,last@example.com x",,FR,2025-06-02,,paid,"fragile, handle with care"
+ORD-10083,Lorn Stonebridge,lorn.stonebridge19@example.com,+44 7700 900907,DE,18 May 2025,2825.14,pending,second order this month
+ORD-10247,Elio Oakhurst,elio.oakhurst47@example.com  ,+1 555-0195,SG,2025-10-26, €455.75,paid,second order this month
+ORD-10210,Nolan Northcott,nolan.northcott32@example.com  ,+44 7700 900127,GB,29/03/2025," $4,782.83 ",shipped,invoice needed
+ORD-10103,Mira Stonebridge,mira.stonebridge3@example.com,+44 7700 900872,FR,2025-07-28,4381.43,Shipped,call before delivery
+ORD-20059,Joss Grantley,joss.grantley6@example.com,+44 7700 900975,GB,12/04/2025,2691.50,complete,"fragile, handle with care"
+ORD-10180,Lorn Kestrel,lorn.kestrel44@example.com,+44 7700 900253,DE,03/09/2025,"€3,177.43",refunded  ,invoice needed
+ORD-10008,Rhea Fairbarn,rhea.fairbarn82@example.com,+91 00000 33710,IN,28 Aug 2025,"€1,213.83",Paid,office address
+ORD-10099,Lorn Stonebridge, Lorn.stonebridge28@example.com ,+44 7700 900308,FR,08/07/2025,3661,paid,"asked for ""express"" shipping"
+ORD-10115,Pavel Larkspur  , pavel.larkspur80@example.com,+1 555-0165,SG,2025-07-11,"€2,136.83", paid,"fragile, handle with care"
+ORD-10027,Soren Marlowe,soren.marlowe55@example.com,+1 555-0198,US,03/10/2025,3973,cancelled,call before delivery
+ORD-10164,Kiva Ashdown,kiva.ashdown56@example.com,+1 555-0182,US,04 Aug 2025,2380,PAID,"fragile, handle with care"
+ORD-10049,Cato Quillfeather,cato.quillfeather14@example.com,+44 7700 900107,GB,08/08/2025,"£ 3,740.23  ",pending  ,office address
+ORD-10051, Quin Eastlake,quin.eastlake26@example.com,+44 7700 900286,FR,2025-05-26,4011,refunded,no substitutions
+ORD-10144,Pavel Larkspur,pavel.larkspur42@example.com,+1 555-0147,SG,2025-08-21,"1,505.37",refunded  ,call before delivery
+ORD-10131,Wren Kestrel,wren.kestrel47@example.com,+1 555-0105,SG,2025-08-10,2141.21,shipped,gift wrap
+ORD-10152,Imra Ravenhill,imra.ravenhill32@example.com  ,+91 00000 77092,IN,16 Sep 2025,964.82,pending  ,call before delivery
+ORD-10002,Pavel Holloway,pavel.holloway37@example.com  ,+1 555-0182,US,25/12/2025," 3,679.45",Shipped,"delivery window 9-12, weekdays"
+ORD-10101, Joss Jessop ,joss.jessop32@example.com,,IN,2025-09-26,4018,refunded,"fragile, handle with care"
+ORD-10204,Brenn Northcott,brenn.northcott11@example.com,,DE,05 Dec 2025,"1,993.29",paid,invoice needed
+ORD-10293,Elio Oakhurst,elio.oakhurst33@example.com,+1 555-0182,US,2025-09-24,"£ 1,188.40",paid,"asked for ""express"" shipping"
+ORD-10088,Quin Ingram,quin.ingram87@example.com,+1 555-0168,US,2025-11-22,"£ 4,775.47  ",Paid,gift wrap
+ORD-10174, Mira Larkspur,mira.larkspur63@example.com,+44 7700 900900,GB,2025-01-15,"$2,584.09",refunded,call before delivery
+ORD-10143,Imra Grantley,imra.grantley70@example.com,+44 7700 900714,DE,2025-11-21,506.63,pending,no substitutions
+ORD-10283,Fenna Eastlake,fenna.eastlake18@example.com,+1 555-0105,SG,13/09/2025,"€3,762.76",pending,no substitutions
+ORD-10149,Cato Ingram,cato.ingram1@example.com,+1 555-0186,SG,18/05/2025," £ 3,695.43",pending,gift wrap
+ORD-10094,Lorn Ravenhill  ,lorn.ravenhill99@example.com,+44 7700 900426,DE,2025-10-04,423.62,cancelled,office address
+ORD-10003,Cato Fairbarn,cato.fairbarn74@example.com,+44 7700 900337,FR,11 May 2025,2405, REFUNDED,"fragile, handle with care"
+ORD-10281,Soren Ravenhill,soren.ravenhill8@example.com,+1 555-0128,SG,04 Feb 2025,"3,486.26",cancelled,repeat customer
+ORD-10020,Rhea Eastlake,rhea.eastlake73@example.com,+44 7700 900808,GB,2025-04-19,"£ 4,671.24",pending,
+ORD-20017,Joss Fairbarn,"first,last@example.com x",+1 555-0139,US,06/05/2025,4001,refunded,call before delivery
+ORD-10154,Rhea Oakhurst,rhea.oakhurst78@example.com,,GB,30/09/2025,1074.87,shipped,gift wrap
+ORD-20029, Orla Larkspur ,orla.larkspur74@example.com  ,+1 555-0134,SG,05-03-2025,"$4,080.24  ",Paid,gift wrap
+ORD-10046,Hale Oakhurst, hale.oakhurst4@example.com,,GB,2025-09-01,2965.07,cancelled  ,repeat customer
+ORD-10208,Uma Jessop,uma.jessop17@example.com,+44 7700 900251,GB,15/02/2025,"1,214.94",refunded,leave at front desk
+ORD-10093,Dara Ashdown,dara.ashdown51@example.com,+44 7700 900326,GB,23 Mar 2025,2803.54,refunded,second order this month
+ORD-10159,Lorn Dunmore,lorn.dunmore33@example.com,+1 555-0141,US,28 Mar 2025,4433.91,Shipped,call before delivery
+ORD-10053,Pavel Quillfeather,pavel.quillfeather10@example.com,+1 555-0101,SG,2025-03-13,"$1,410.91  ",pending,gift wrap
+ORD-10192,Imra Ingram,imra.ingram82@example.com,+44 7700 900666,FR,26/09/2025,"£ 2,328.85",pending,
+ORD-10112,Alda Fairbarn,alda.fairbarn49@example.com,,DE,16 May 2025,397,pending,
+ORD-20038,Alda Kestrel,alda.kestrel75@example.com,+44 7700 900116,FR,14/03/2025,-9,on hold,"fragile, handle with care"
+ORD-10041,Uma Ingram,uma.ingram41@example.com,+44 7700 900174,FR,2025-10-13,"2,135.21",refunded,"delivery window 9-12, weekdays"
+ORD-10111,Kiva Larkspur,kiva.larkspur65@example.com,,FR,2025-08-07,"4,295.51",cancelled,second order this month
+ORD-10072,Gavri Ravenhill, gavri.ravenhill84@example.com ,+44 7700 900267,DE,25/11/2025,724,CANCELLED,no substitutions
+ORD-10206, Dara Eastlake,dara.eastlake26@example.com,+91 00000 26580,IN,02/01/2025,40,paid,"delivery window 9-12, weekdays"
+ORD-10027 ,Soren Marlowe,soren.marlowe55@example.com,+1 555-0198,US,03/10/2025,3973,cancelled,call before delivery
+ORD-10121,Elio Bellweather,elio.bellweather88@example.com,+44 7700 900358,DE,12/03/2025,1648.97,paid,"fragile, handle with care"
+ORD-10025,Nolan Holloway, nolan.holloway20@example.com,+1 555-0128,US,2025-05-31,"$2,972.81",REFUNDED,
+, Gavri Northcott,gavri.northcott96@example.com,+1 555-0133,SG,21 Dec 2025, 3171 ,cancelled,
+ORD-10087, Alda Larkspur, alda.larkspur87@example.com ,+44 7700 900246,DE,20 Aug 2025,£ 346.69,cancelled,
+ORD-10255,Nolan Quillfeather,nolan.quillfeather21@example.com,+1 555-0189,SG,2025-02-18,"€2,418.18",Cancelled,call before delivery
+ORD-10034,Alda Dunmore,alda.dunmore99@example.com,,US,2025-10-17,"€3,448.45",pending,call before delivery
+ORD-10276,Joss Corvane  ,joss.corvane37@example.com,,IN,07/07/2025,2929  ,cancelled,"asked for ""express"" shipping"
+ORD-20027,Vance Ashdown,vance.ashdown57@example.com,+44 7700 900259,DE,31/04/2025,"$1,372.14",paid,
+ORD-20012,Fenna Marlowe,no-at-sign.example.com,+1 555-0133,US,2025-08-14,"$1,157.17",PROCESSING,
+ORD-10008,Rhea Fairbarn,rhea.fairbarn82@example.com,+91 00000 33710,IN,28 Aug 2025,"€1,213.83",Paid,office address
+ORD-10223,Xavi Larkspur,xavi.larkspur50@example.com,+44 7700 900888,GB,28 Oct 2025,"£ 4,468.41",pending,leave at front desk
+ORD-10256,Nolan Kestrel,nolan.kestrel95@example.com,,DE,15 Nov 2025,4012,pending,
+ORD-10028,Fenna Kestrel,fenna.kestrel54@example.com,+91 00000 68126,IN,2025-11-25,4254.77,refunded,office address
+Ord-10293,Elio Oakhurst,elio.oakhurst33@example.com,+1 555-0182,US,2025-09-24,"£ 1,188.40",paid,"asked for ""express"" shipping"
+ORD-10175,Quin Bellweather,quin.bellweather20@example.com,+91 00000 49979,IN,22 Jan 2025," €3,465.55 ",paid,
+ORD-10010,Joss Grantley,joss.grantley26@example.com,+1 555-0127,US,19 Sep 2025,€338.03,shipped,leave at front desk
+ORD-10224,Quin Northcott,quin.northcott8@example.com,+44 7700 900360,GB,2025-03-13, 1408.19,Shipped,no substitutions
+ORD-10250,Lorn Grantley,lorn.grantley50@example.com,+1 555-0170,SG,2025-02-08,"£ 1,765.86",Refunded,gift wrap
+ORD-10264,Joss Bellweather,joss.bellweather28@example.com,+44 7700 900242,GB,16/12/2025,"$4,768.20",Cancelled  ,no substitutions
+ORD-10025,Nolan Holloway, nolan.holloway20@example.com,+1 555-0128,US,2025-05-31,"$2,972.81",REFUNDED,
+Ord-10223,Xavi Larkspur,xavi.larkspur50@example.com,+44 7700 900888,GB,28 Oct 2025,"£ 4,468.41",pending,leave at front desk
+ORD-10062,Lorn Pennywise,lorn.pennywise36@example.com,+44 7700 900875,DE,06 Jul 2025,"€1,113.14",cancelled  ,leave at front desk
+ORD-10148,Elio Fairbarn,elio.fairbarn31@example.com,+44 7700 900409,GB,05 Mar 2025," 3,171.65",pending,second order this month
+ORD-10202, Orla Ravenhill,orla.ravenhill34@example.com,+91 00000 27003,IN,2025-10-20,1539,Pending,repeat customer
+ORD-10212,Lorn Thistlewood,LORN.THISTLEWOOD30@EXAMPLE.COM,+44 7700 900635,GB,2025-03-01,$468.90,pending,"fragile, handle with care"
+ORD-10170, Elio Dunmore,elio.dunmore64@example.com,+1 555-0156,SG,14 Apr 2025,"$1,927.33",shipped,
+ORD-20011,Alda Ingram,first.last@,+44 7700 900679,DE,12 Mar 2025,2352.08,PAID  ,"delivery window 9-12, weekdays"
+ORD-10089,Fenna Eastlake,fenna.eastlake87@example.com,+44 7700 900634,DE,2025-07-03,3581.26,refunded,invoice needed
+ORD-10163,Imra Jessop,imra.jessop45@example.com,+44 7700 900841,FR,09/04/2025, 4521,paid,"fragile, handle with care"
+ORD-10234,Alda Ashdown,alda.ashdown1@example.com,+44 7700 900270,FR,2025-11-30,"$3,575.25",pending,second order this month
+ORD-10066,Elio Northcott,elio.northcott19@example.com,+44 7700 900990,FR,2025-09-12,874.11,pending,call before delivery
+ORD-20042, Xavi Stonebridge,xavi.stonebridge93@example.com,+91 00000 47054,IN,15 Aug 2025,free,on hold,"asked for ""express"" shipping"
+ORD-10279,Dara Kestrel,Dara.kestrel69@example.com,+44 7700 900989,FR,01 May 2025,1359,Paid,repeat customer
+ORD-10112,Alda Fairbarn,alda.fairbarn49@example.com,,DE,16 May 2025,397,pending,
+ORD-10171,Imra Ravenhill,imra.ravenhill72@example.com,+44 7700 900609,DE,28 Feb 2025,4167,shipped,invoice needed
+ORD-10270,Hale Ravenhill,hale.ravenhill46@example.com,+44 7700 900759,FR,2025-06-25,£ 921.75,shipped,second order this month
+ORD-10248,Orla Fairbarn,orla.fairbarn31@example.com,+44 7700 900333,GB,07/02/2025,"4,235.08",pending,"delivery window 9-12, weekdays"
+ORD-10133,Pavel Thistlewood  ,pavel.thistlewood83@example.com,+1 555-0129,SG,2025-07-30,"£ 1,351.05",PAID,"asked for ""express"" shipping"
+ORD-20060, Xavi Eastlake,xavi.eastlake20@example.com,+44 7700 900240,GB,2025-08-18,"$3,480.50",shipped!,
+,Vance Ingram,"first,last@example.com x",+1 555-0119,US,06/07/2025,"1,423.72",shipped,repeat customer
+ORD-10093,Dara Ashdown,dara.ashdown51@example.com,+44 7700 900326,GB,23 Mar 2025,2803.54,refunded,second order this month
+ORD-10042, Xavi Ashdown,xavi.ashdown85@example.com,+44 7700 900497,DE,06/02/2025,$477.78, refunded,
+ORD-10176,Fenna Thistlewood,fenna.thistlewood95@example.com,+44 7700 900481,DE,03/12/2025,634.88  ,paid,invoice needed
+ORD-10063,Fenna Marlowe,fenna.marlowe91@example.com,+44 7700 900182,GB,2025-04-04,"€2,001.65", refunded,repeat customer
+ORD-10207,Brenn Marlowe,brenn.marlowe11@example.com,+1 555-0147,SG,29/07/2025,"$2,731.43",paid,repeat customer
+ORD-10095,Uma Marlowe, uma.marlowe48@example.com,+44 7700 900111,GB,24 Nov 2025,3859.05,shipped,
+ORD-10048,Mira Northcott,mira.northcott70@example.com,+44 7700 900841,GB,09/12/2025,€617.51, Pending ,call before delivery
+ORD-10284, Alda Ashdown ,alda.ashdown75@example.com,+1 555-0122,SG,30/05/2025,"1,335.18",shipped,"asked for ""express"" shipping"
+ORD-10132,Kiva Thistlewood  ,kiva.thistlewood49@example.com  ,+44 7700 900337,DE,06/12/2025,1386.79, paid,office address
+ORD-20040,Quin Kestrel,quin.kestrel35@example.com,+1 555-0145,SG,03 May 2025,"-1,250.00",PROCESSING,leave at front desk
+ORD-10010,Joss Grantley,joss.grantley26@example.com,+1 555-0127,US,19 Sep 2025,€338.03,shipped,leave at front desk
+ORD-10209, Tali Thistlewood, tali.thistlewood46@example.com ,+44 7700 900352,GB,01 Jul 2025," €2,320.69 ",shipped,
+ORD-10075,Nolan Ashdown,nolan.ashdown18@example.com,+44 7700 900840,FR,2025-12-20,"3,455.27",cancelled,second order this month
+ORD-10155, Kiva Stonebridge,kiva.stonebridge1@example.com,+91 00000 79100,IN,16/06/2025,"€4,126.16",Refunded,no substitutions
+ORD-10153, Hale Quillfeather,hale.quillfeather52@example.com,+44 7700 900786,GB,2025-11-16,"$1,252.54",refunded,
+ORD-10237,Uma Fairbarn,uma.fairbarn89@example.com,+1 555-0195,SG,16/06/2025,£ 767.29,PAID,second order this month
+ORD-10124, Imra Stonebridge ,imra.stonebridge43@example.com,+1 555-0116,US,04/05/2025,"€3,556.75  ",Refunded,invoice needed
+ORD-10246,Mira Quillfeather,mira.quillfeather29@example.com,+1 555-0113,US,20/05/2025,"£ 2,879.47",cancelled  ,repeat customer
+ORD-10219,Vance Kestrel,vance.kestrel67@example.com,,US,14/12/2025,"$4,365.93",cancelled,office address
+ORD-10022,Gavri Ashdown,gavri.ashdown78@example.com  ,+44 7700 900529,DE,05 May 2025,1290,Paid,no substitutions
+ORD-10078,Rhea Stonebridge,rhea.stonebridge36@example.com,+91 00000 15183,IN,21 Oct 2025,"1,522.07",paid,
+ORD-20031, Xavi Fairbarn,xavi.fairbarn37@example.com,+44 7700 900319,DE,5/3/25,901,refunded,call before delivery
+ORD-10071, Hale Kestrel,hale.kestrel13@example.com,+44 7700 900541,DE,22/05/2025,"£ 4,642.46",pending,repeat customer
+ORD-10244,Hale Kestrel,hale.kestrel31@example.com,+1 555-0196,SG,2025-01-05,"€3,055.88",Shipped,"asked for ""express"" shipping"
+ORD-10023,Pavel Grantley,pavel.grantley36@example.com,+1 555-0171,US,13 Sep 2025,"£ 3,027.40",paid  ,call before delivery
+ORD-10217,Elio Ravenhill  ,elio.ravenhill58@example.com,,IN,13 Oct 2025,"$1,958.83  ",CANCELLED,
+ORD-20019,Kiva Grantley,user@@example.com,+91 00000 40388,IN,2025-05-25,2837.64,pending,office address
+ORD-10021, Wren Kestrel,wren.kestrel86@example.com,+44 7700 900502,FR,2025-06-10,£ 707.38,cancelled,"asked for ""express"" shipping"
+ORD-10029, Nolan Northcott,nolan.northcott85@example.com,,FR,22 Jun 2025,"2,626.97",shipped,"delivery window 9-12, weekdays"
+Ord-10207,Brenn Marlowe,brenn.marlowe11@example.com,+1 555-0147,SG,29/07/2025,"$2,731.43",paid,repeat customer
+   ,Fenna Jessop,first.last@,+91 00000 27271,IN,17/09/2025,435.12,shipped,
+ORD-10275,Gavri Grantley,gavri.grantley45@example.com,+44 7700 900404,DE,01 Jun 2025,"€2,407.55",PAID,office address
+ORD-10193,Cato Ingram,cato.ingram41@example.com,+44 7700 900582,DE,14/06/2025,"£ 2,291.72",shipped,"asked for ""express"" shipping"
+ORD-10012,Elio Ashdown,elio.ashdown11@example.com,+44 7700 900715,GB,2025-03-29,1452,Refunded,invoice needed
+ORD-10299,Alda Dunmore,alda.dunmore12@example.com,+44 7700 900753,DE,27 Nov 2025,"€1,790.70", Refunded,"asked for ""express"" shipping"
+ORD-10242,Hale Ingram, hale.ingram45@example.com ,+91 00000 73256,IN,2025-11-09,414.52,refunded,
+ORD-10005,Orla Corvane,ORLA.CORVANE42@EXAMPLE.COM,+1 555-0121,US,02 Jan 2025,"€1,613.21",Paid,invoice needed
+ORD-10039, Orla Grantley,ORLA.GRANTLEY71@EXAMPLE.COM,,DE,15/11/2025,"$4,465.47", paid,"asked for ""express"" shipping"
+ORD-10067,Pavel Pennywise  ,pavel.pennywise71@example.com,+44 7700 900335,GB,14/06/2025,1445.15,Cancelled,"fragile, handle with care"
+ORD-10294,Cato Pennywise, cato.pennywise85@example.com,+91 00000 12113,IN,25 Mar 2025,"$2,857.05", cancelled,call before delivery
+ORD-10187,Tali Marlowe,tali.marlowe12@example.com,+44 7700 900339,GB,21 Nov 2025,3319.48,shipped,repeat customer
+ord-10132,Kiva Thistlewood  ,kiva.thistlewood49@example.com  ,+44 7700 900337,DE,06/12/2025,1386.79, paid,office address
+ORD-10269,Quin Marlowe,quin.marlowe9@example.com,+44 7700 900870,DE,08 Jul 2025,"3,327.07",Refunded,call before delivery
+ORD-10061,Lorn Thistlewood,lorn.thistlewood60@example.com,+1 555-0122,US,27 Jul 2025,"€1,735.94",cancelled,repeat customer
+ORD-10033, Gavri Oakhurst ,gavri.oakhurst13@example.com,+44 7700 900836,DE,25/09/2025,3156,refunded,"asked for ""express"" shipping"
+ORD-10268,Alda Pennywise, alda.pennywise94@example.com ,+44 7700 900720,FR,03/09/2025,"$1,716.09",shipped,office address
+ORD-10277,Brenn Kestrel,brenn.kestrel63@example.com,+44 7700 900846,FR,12/03/2025,518.60,refunded,"delivery window 9-12, weekdays"
+ORD-10249,Brenn Quillfeather,Brenn.quillfeather42@example.com,+91 00000 89604,IN,18/01/2025,"3,612.84",paid  ,"fragile, handle with care"
+ORD-20061,Alda Fairbarn,Alda.fairbarn4@example.com,+91 00000 18131,IN,2025-01-02," $3,370.01 ",unknown,call before delivery
+ORD-10267,Pavel Thistlewood,pavel.thistlewood83@example.com  ,+91 00000 31292,IN,2025-10-01,"£ 3,119.88  ",shipped,second order this month
+ORD-20035,Imra Bellweather,imra.bellweather86@example.com,+44 7700 900809,GB,2025-06-31,$999.24  , cancelled,gift wrap
+ORD-10035,Vance Northcott,vance.northcott17@example.com  ,,IN,18 Aug 2025,"$4,750.74",cancelled,"asked for ""express"" shipping"
+ORD-10126,Fenna Northcott,Fenna.northcott97@example.com,+91 00000 15776,IN,2025-12-29,639.78,refunded,"fragile, handle with care"
+ORD-10085,Elio Kestrel,ELIO.KESTREL67@EXAMPLE.COM,+44 7700 900794,DE,05 Jun 2025,3680,PAID,invoice needed
+ORD-10197,Brenn Jessop,brenn.jessop88@example.com,+91 00000 29628,IN,18 Jan 2025,157.51  ,paid,repeat customer
+ORD-10177,Lorn Kestrel,lorn.kestrel70@example.com,+91 00000 54205,IN,05 May 2025,1141,PAID,office address
+ORD-10199,Orla Ravenhill,orla.ravenhill14@example.com,+1 555-0130,SG,2025-03-10,"4,603.26",shipped,office address
+ORD-20041,Soren Fairbarn,soren.fairbarn10@example.com,+1 555-0155,SG,27 Aug 2025,,shipped,second order this month
+ORD-10259,Dara Northcott,dara.northcott13@example.com,+1 555-0149,US,2025-12-22, £ 237.37,cancelled,second order this month
+ORD-20026,Wren Grantley,wren.grantley92@example.com,+44 7700 900785,GB,2025/03/05,1563,shipped,call before delivery
+ORD-10183,Mira Ashdown,mira.ashdown6@example.com,+91 00000 46730,IN,2025-10-29,"£ 2,237.79",shipped,"delivery window 9-12, weekdays"
+ORD-10239,Wren Ingram, wren.ingram16@example.com ,+1 555-0156,US,2025-07-04, 3640.39,cancelled,"delivery window 9-12, weekdays"
+ORD-10297,Joss Fairbarn,joss.fairbarn49@example.com,,DE,03 Sep 2025,€802.81,paid,call before delivery
+ORD-10214, Joss Pennywise, joss.pennywise79@example.com,+44 7700 900363,GB,2025-11-17,"£ 3,778.79",cancelled,
+ORD-10169, Mira Oakhurst,mira.oakhurst57@example.com,+44 7700 900741,GB,22/06/2025,904,PENDING,repeat customer
+ORD-10114, Imra Fairbarn ,imra.fairbarn25@example.com,+44 7700 900337,DE,23/08/2025,3672.61  ,refunded  ,second order this month
+ORD-10156,Joss Marlowe,joss.marlowe59@example.com,+44 7700 900115,FR,20 Sep 2025,"£ 1,263.01", paid,office address
+ORD-10057,Cato Northcott,CATO.NORTHCOTT10@EXAMPLE.COM,+91 00000 89157,IN,29 Aug 2025,"£ 3,990.56",pending,
+ORD-10019,Cato Bellweather,cato.bellweather13@example.com,+44 7700 900382,FR,13 Jun 2025,"$2,577.00",shipped,invoice needed
+ORD-10032,Alda Eastlake,alda.eastlake80@example.com,,IN,01 Dec 2025," £ 1,573.27",Shipped,repeat customer
+   ,Uma Dunmore,Uma.dunmore9@example.com,+1 555-0107,US,08/12/2025,"$3,650.75",pending  ,call before delivery
+ORD-10268,Alda Pennywise, alda.pennywise94@example.com ,+44 7700 900720,FR,03/09/2025,"$1,716.09",shipped,office address
+ORD-10076,Tali Eastlake,tali.eastlake90@example.com,+44 7700 900818,FR,15 Sep 2025," £ 2,731.44", paid,"asked for ""express"" shipping"
+ORD-20052,Kiva Dunmore,kiva.dunmore49@example.com  ,+1 555-0100,SG,2025-10-14,370.99,on hold,second order this month
+ORD-10118, Cato Stonebridge, cato.stonebridge68@example.com,+44 7700 900880,DE,2025-07-30,1417.88, Refunded,office address
+ORD-10289,Cato Northcott,cato.northcott84@example.com,+91 00000 82132,IN,15 Nov 2025,4168,paid,repeat customer
+ORD-20043,Orla Holloway,orla.holloway38@example.com,,SG,2025-06-08,-9,Pending,second order this month
+ORD-20023,Alda Northcott  ,alda.northcott86@example.com,+44 7700 900705,DE,00/01/2025,"£ 2,283.94",pending,gift wrap
+ORD-10216,Nolan Stonebridge  ,nolan.stonebridge3@example.com,+44 7700 900724,DE,2025-07-27,"$1,879.39",REFUNDED,
+ORD-10012,Elio Ashdown,elio.ashdown11@example.com,+44 7700 900715,GB,2025-03-29,1452,Refunded,invoice needed
+ORD-10026,Lorn Quillfeather,Lorn.quillfeather15@example.com,+1 555-0169,SG,23 Apr 2025,"£ 1,837.67",refunded,
+ORD-10005,Orla Corvane,ORLA.CORVANE42@EXAMPLE.COM,+1 555-0121,US,02 Jan 2025,"€1,613.21",Paid,invoice needed
+ORD-10138, Soren Corvane,soren.corvane81@example.com,+44 7700 900842,FR,28 Dec 2025,$48.87,CANCELLED,leave at front desk
+ORD-20053,Uma Quillfeather,uma.quillfeather55@example.com,+44 7700 900159,GB,23/02/2025,"$2,316.15",paid?,
+ORD-10069,Orla Kestrel,orla.kestrel83@example.com,+91 00000 43348,IN,26/01/2025,2323,shipped,gift wrap
+ORD-20034,Cato Stonebridge  ,cato.stonebridge24@example.com,+1 555-0151,US,20250305,-9,,no substitutions
+ORD-10135,Pavel Quillfeather,Pavel.quillfeather33@example.com,+1 555-0153,US,26/01/2025,"£ 3,897.92",PENDING,"asked for ""express"" shipping"
+ORD-10203,Mira Dunmore,mira.dunmore60@example.com,,IN,07 Jan 2025,3396,pending,no substitutions
+ORD-10286,Alda Bellweather,alda.bellweather79@example.com,+91 00000 38928,IN,24/02/2025,1450,Cancelled,no substitutions
+ORD-10070,Brenn Bellweather  , brenn.bellweather23@example.com,+44 7700 900122,GB,2025-10-03,"2,296.65",paid,"delivery window 9-12, weekdays"
+ORD-10263,Imra Eastlake,imra.eastlake85@example.com,+44 7700 900177,FR,08/01/2025,"€1,858.64",refunded,second order this month
+ORD-10296,Hale Marlowe,hale.marlowe95@example.com,+44 7700 900177,GB,26 Sep 2025,£ 575.40,paid,no substitutions
+ORD-10235,Hale Grantley,hale.grantley88@example.com,,US,2025-05-14,"1,286.94",shipped,
+ORD-20033,Elio Dunmore,elio.dunmore15@example.com,+1 555-0117,SG,00/01/2025,"£ 1,353.17", pending ,second order this month
+ORD-10285,Vance Bellweather,vance.bellweather15@example.com,,IN,23/04/2025,£ 709.14,cancelled,second order this month
+ORD-10295, Elio Oakhurst ,ELIO.OAKHURST69@EXAMPLE.COM,+1 555-0125,SG,26/09/2025,"£ 1,065.08",pending,office address
+ORD-10081,Cato Marlowe,cato.marlowe50@example.com,+44 7700 900881,DE,14/01/2025,€974.14,pending,second order this month
+ORD-10030,Soren Stonebridge,soren.stonebridge58@example.com,+1 555-0129,SG,30/04/2025, 4553.16,pending,repeat customer
+ORD-20039,Dara Marlowe,dara.marlowe13@example.com,+44 7700 900398,FR,17/12/2025,1.2.3,,"delivery window 9-12, weekdays"
+ORD-10055,Dara Oakhurst,dara.oakhurst47@example.com,+1 555-0191,US,2025-09-19,"$3,157.86", cancelled ,no substitutions
+ORD-10240,Uma Kestrel,uma.kestrel57@example.com,,GB,2025-10-31,"£ 3,683.06",shipped,gift wrap
+ORD-10173,Hale Fairbarn  ,hale.fairbarn40@example.com,,US,05 Oct 2025," €1,589.39",cancelled,
+ORD-10190,Quin Oakhurst,QUIN.OAKHURST57@EXAMPLE.COM,,IN,18 Jan 2025,£ 792.23,pending,"asked for ""express"" shipping"
+ORD-10074,Xavi Corvane,xavi.corvane88@example.com,+1 555-0143,SG,06/05/2025, 666.37,paid,office address
+ORD-10197,Brenn Jessop,brenn.jessop88@example.com,+91 00000 29628,IN,18 Jan 2025,157.51  ,paid,repeat customer
+ORD-10285 ,Vance Bellweather,vance.bellweather15@example.com,,IN,23/04/2025,£ 709.14,cancelled,second order this month
+ORD-10091,Alda Marlowe,alda.marlowe17@example.com,+1 555-0136,US,27 Jun 2025,£ 345.50, paid,"asked for ""express"" shipping"
+ORD-10064,Tali Ravenhill,tali.ravenhill45@example.com,+91 00000 54461,IN,23/05/2025,"€3,868.10",REFUNDED  ,invoice needed
+ORD-20032,Tali Northcott,tali.northcott47@example.com,+1 555-0168,US,2025-02-30,"$2,430.79",n/a,second order this month
+ORD-10047,Wren Thistlewood, wren.thistlewood67@example.com,+44 7700 900849,DE,2025-03-15,"£ 1,520.53  ",Paid,repeat customer
+ORD-20049,Imra Marlowe,imra.marlowe95@example.com,+44 7700 900290,FR,02 Sep 2025,,CANCELLED,"delivery window 9-12, weekdays"
+ORD-20037,Nolan Holloway,nolan.holloway31@example.com  ,,SG,05 Sep 2025,  ,cancelled,no substitutions
+ORD-10044,Quin Pennywise,Quin.pennywise34@example.com,+44 7700 900809,DE,24/09/2025,603.75,paid,no substitutions
+ORD-10018,Uma Larkspur, uma.larkspur21@example.com,+1 555-0195,US,2025-08-27,"£ 2,951.90", cancelled,leave at front desk
+ORD-10273,Rhea Dunmore,rhea.dunmore48@example.com,+44 7700 900863,FR,14/12/2025,"$4,443.17",refunded,invoice needed
+ORD-10260,Vance Larkspur  , vance.larkspur1@example.com ,+44 7700 900278,FR,15 Sep 2025,"€1,424.12",Shipped,
+ORD-10200,Rhea Holloway,rhea.holloway83@example.com,+91 00000 53633,IN,06 May 2025,"2,594.34", shipped,office address
+ORD-10278,Uma Kestrel,uma.kestrel2@example.com,+44 7700 900512,GB,2025-02-21," £ 3,220.92",pending,no substitutions
+ord-10263,Imra Eastlake,imra.eastlake85@example.com,+44 7700 900177,FR,08/01/2025,"€1,858.64",refunded,second order this month
+ORD-10119,Tali Ingram,tali.ingram28@example.com,+1 555-0131,US,2025-06-27,3587,refunded,call before delivery
+ORD-10231,Joss Oakhurst,joss.oakhurst90@example.com,+44 7700 900439,FR,24 Jan 2025,1389, refunded ,invoice needed
+ORD-10226,Wren Grantley  ,wren.grantley42@example.com,+1 555-0170,US,01/08/2025,"2,086.34",Shipped,call before delivery
+ORD-10161, Lorn Grantley,lorn.grantley42@example.com,+44 7700 900939,GB,2025-04-16,"$3,913.98",cancelled,"asked for ""express"" shipping"
+,Elio Ingram,elio.ingram76@example.com,,FR,2025-10-20,£ 289.32,Cancelled,"fragile, handle with care"
+ ORD-10081,Cato Marlowe,cato.marlowe50@example.com,+44 7700 900881,DE,14/01/2025,€974.14,pending,second order this month
+ORD-10158,Gavri Kestrel,gavri.kestrel5@example.com,+1 555-0160,US,16/11/2025,3479.89,shipped,"delivery window 9-12, weekdays"
+ORD-10134,Vance Fairbarn,vance.fairbarn62@example.com,+1 555-0161,SG,16/04/2025,109.94,Refunded  ,repeat customer
+ORD-10169, Mira Oakhurst,mira.oakhurst57@example.com,+44 7700 900741,GB,22/06/2025,904,PENDING,repeat customer
+,Alda Kestrel,alda.kestrel85@example.com,+44 7700 900191,DE,15 Foo 2025,"$3,177.14  ",returned,leave at front desk
+ORD-10182,Kiva Larkspur,kiva.larkspur12@example.com,+1 555-0128,US,02/10/2025, $88.62,refunded,repeat customer
+ORD-10145,Orla Marlowe,orla.marlowe34@example.com,+44 7700 900785,GB,25/12/2025, 243.35 ,Pending,repeat customer
+ORD-10009,Hale Fairbarn,hale.fairbarn62@example.com,+44 7700 900541,GB,2025-05-03,1979.13,paid,second order this month
+ORD-10245,Pavel Quillfeather,pavel.quillfeather91@example.com,+44 7700 900286,DE,03 Apr 2025,"€2,414.31",Pending,office address
+ORD-10178,Fenna Quillfeather,fenna.quillfeather47@example.com,+44 7700 900428,FR,06 Aug 2025, 1877,Cancelled,repeat customer
+ORD-20020, Uma Jessop,user name@example.com,+44 7700 900772,GB,29/02/2025,"€2,175.93", shipped,leave at front desk
+ORD-10265,Hale Kestrel  ,hale.kestrel94@example.com,+44 7700 900845,DE,2025-01-13,868.61,PENDING,office address
+ORD-10102, Gavri Grantley,gavri.grantley77@example.com,+44 7700 900619,DE,2025-06-05,"€2,469.59",REFUNDED,second order this month
+ORD-10074,Xavi Corvane,xavi.corvane88@example.com,+1 555-0143,SG,06/05/2025, 666.37,paid,office address
+ORD-10097,Brenn Ravenhill,brenn.ravenhill22@example.com,+1 555-0181,SG,2025-06-23, 3329.70, pending,second order this month
+ORD-10216 ,Nolan Stonebridge  ,nolan.stonebridge3@example.com,+44 7700 900724,DE,2025-07-27,"$1,879.39",REFUNDED,
+ORD-10291,Tali Quillfeather,tali.quillfeather8@example.com,+44 7700 900448,GB,14/05/2025,"€1,588.37",shipped,invoice needed
+ORD-10106, Elio Ravenhill,elio.ravenhill18@example.com,+1 555-0151,SG,2025-08-26, 3656.24,cancelled,repeat customer
+ORD-20025,Lorn Larkspur  ,lorn.larkspur61@example.com  ,+44 7700 900233,DE,29/02/2025,4049.63  ,shipped,leave at front desk
+ORD-10292,Quin Grantley,quin.grantley19@example.com,+1 555-0140,SG,07 Sep 2025,"€1,456.95", Shipped ,no substitutions
+ ORD-10091,Alda Marlowe,alda.marlowe17@example.com,+1 555-0136,US,27 Jun 2025,£ 345.50, paid,"asked for ""express"" shipping"
+ORD-20022,Imra Oakhurst  ,user@@example.com,+1 555-0148,SG,23 Sep 2025,"€2,480.63",SHIPPED,
+ORD-10037,Cato Holloway, CATO.HOLLOWAY86@EXAMPLE.COM,+44 7700 900628,DE,2025-02-26,"€4,781.86",pending  ,
+ORD-10195,Cato Stonebridge,cato.stonebridge16@example.com,+1 555-0126,US,08/06/2025,"1,487.34",CANCELLED,invoice needed
+ORD-10221,Brenn Stonebridge  ,brenn.stonebridge95@example.com,+91 00000 46724,IN,06/02/2025,"$4,639.43",shipped,"asked for ""express"" shipping"
+ORD-10073,Wren Northcott,wren.northcott34@example.com,+44 7700 900440,GB,11/01/2025,"£ 2,300.17",Refunded,gift wrap
+ORD-10218,Imra Eastlake,Imra.eastlake90@example.com,+1 555-0144,SG,10/08/2025, $234.62,refunded,"asked for ""express"" shipping"
+ORD-10205, Gavri Larkspur,gavri.larkspur91@example.com,+91 00000 53581,IN,2025-05-10,"$1,928.06",refunded  ,
+ORD-10179,Alda Holloway,ALDA.HOLLOWAY2@EXAMPLE.COM,+1 555-0187,US,2025-08-07,3169, PENDING,office address
+ORD-10287,Soren Pennywise, soren.pennywise92@example.com ,+44 7700 900138,DE,22/09/2025,2917.19, cancelled,no substitutions
+ORD-10300,Rhea Bellweather,rhea.bellweather72@example.com,+44 7700 900487,GB,25 Apr 2025,640.01,Cancelled,"asked for ""express"" shipping"
+ORD-10288,Alda Marlowe, alda.marlowe31@example.com,+44 7700 900606,FR,2025-11-08,2447.13,pending,no substitutions
+ORD-20013,Alda Ashdown,user@@example.com,+44 7700 900927,DE,13/11/2025,975.19,shipped,call before delivery
+ORD-20045,Wren Holloway,WREN.HOLLOWAY47@EXAMPLE.COM,+44 7700 900466,DE,28 Oct 2025,-9,pending,office address
+ORD-10137, Fenna Holloway,fenna.holloway68@example.com,+44 7700 900998,GB,2025-04-22,$901.29  ,refunded,invoice needed
+ORD-10280,Pavel Kestrel, pavel.kestrel45@example.com,+44 7700 900946,GB,2025-06-07,2798.24,shipped,"delivery window 9-12, weekdays"
+ORD-10113,Tali Fairbarn,tali.fairbarn45@example.com  ,+1 555-0177,US,2025-03-30,"£ 3,860.87",pending,"delivery window 9-12, weekdays"
+ORD-20058,Soren Ravenhill,SOREN.RAVENHILL1@EXAMPLE.COM,+1 555-0123,SG,2025-04-15,4548.24,n/a,"asked for ""express"" shipping"
+ORD-10092,Kiva Holloway,kiva.holloway99@example.com  ,+44 7700 900596,DE,30 Jun 2025,"$4,700.61",Shipped,leave at front desk
+ ord-10097  ,Brenn Ravenhill,brenn.ravenhill22@example.com,+1 555-0181,SG,2025-06-23, 3329.70, pending,second order this month
+ORD-10222, Cato Grantley,cato.grantley89@example.com,+91 00000 85133,IN,04/10/2025,"€1,279.37", refunded,
+ORD-10058,Dara Grantley,dara.grantley33@example.com  ,+44 7700 900312,GB,2025-08-25,2389,Cancelled,gift wrap
+ORD-10136, Rhea Grantley,rhea.grantley1@example.com,+44 7700 900552,DE,10 Dec 2025,"$1,944.78",cancelled,repeat customer
+ORD-10227,Lorn Kestrel,Lorn.kestrel67@example.com,+44 7700 900861,DE,17/02/2025,295.97,pending,invoice needed
+ORD-10108,Vance Marlowe,vance.marlowe5@example.com,+44 7700 900891,FR,20/06/2025,"£ 3,456.48",paid,"asked for ""express"" shipping"
+ORD-20050,Alda Jessop,ALDA.JESSOP35@EXAMPLE.COM,+44 7700 900805,FR,11 Mar 2025,N/A,PAID,no substitutions
+ORD-20015,Kiva Stonebridge,,+44 7700 900772,FR,09 May 2025,"4,738.07",Refunded,gift wrap
+ORD-20062,Uma Ravenhill,uma.ravenhill23@example.com,+91 00000 81654,IN,22/10/2025,4776.29,paid?,second order this month
+ORD-10134,Vance Fairbarn,vance.fairbarn62@example.com,+1 555-0161,SG,16/04/2025,109.94,Refunded  ,repeat customer
+ORD-10238,Orla Pennywise,orla.pennywise92@example.com,+44 7700 900106,GB,21/09/2025,3260,cancelled,invoice needed
+ORD-10290,Cato Fairbarn,CATO.FAIRBARN72@EXAMPLE.COM,+44 7700 900135,GB,01/04/2025, $549.31,pending,no substitutions
+ORD-10258,Pavel Pennywise,pavel.pennywise16@example.com,+1 555-0121,US,12/07/2025,"1,663.99",pending,gift wrap
+ORD-10282,Vance Ravenhill  ,vance.ravenhill20@example.com  ,+1 555-0113,US,2025-04-29,"4,092.63  ", Shipped,
+ORD-10167, Kiva Jessop,kiva.jessop75@example.com,+1 555-0108,SG,29/10/2025,"£ 2,355.92",shipped,"fragile, handle with care"
+ORD-10252,Imra Fairbarn  ,IMRA.FAIRBARN22@EXAMPLE.COM,+1 555-0144,US,2025-12-21,"£ 1,997.94",paid,
+ORD-10272,Lorn Thistlewood,lorn.thistlewood73@example.com,+44 7700 900549,FR,14 Feb 2025, 4317,Cancelled,
+ORD-10100,Mira Quillfeather, Mira.quillfeather72@example.com ,+44 7700 900700,DE,2025-04-22,"€3,118.20",refunded,"delivery window 9-12, weekdays"
+ORD-10253,Lorn Dunmore, lorn.dunmore77@example.com,+44 7700 900358,DE,31/07/2025,"£ 2,585.93", cancelled ,
+ORD-20047,Cato Kestrel,cato.kestrel74@example.com,+1 555-0147,SG,22 Jul 2025,-$40.00,Pending,"delivery window 9-12, weekdays"
+ORD-10040,Dara Jessop,DARA.JESSOP13@EXAMPLE.COM,+44 7700 900866,DE,19/09/2025, 3615 ,pending,office address
+ORD-10140, Elio Corvane , elio.corvane2@example.com,,DE,11/08/2025,"£ 4,667.93",Shipped,call before delivery
+ORD-10188,Hale Ingram,hale.ingram83@example.com,+44 7700 900622,GB,06 Jun 2025," 2,857.18",paid,gift wrap
+ORD-10213,Tali Bellweather,tali.bellweather49@example.com,+1 555-0144,US,27/01/2025, $385.20,paid,gift wrap
+ORD-10129,Brenn Eastlake,BRENN.EASTLAKE73@EXAMPLE.COM,,DE,24 Aug 2025,€679.42,cancelled,"fragile, handle with care"
+ORD-10001,Pavel Kestrel,pavel.kestrel37@example.com,+1 555-0127,SG,2025-11-28,"$2,161.97", shipped ,repeat customer
+ORD-10110,Brenn Stonebridge,Brenn.stonebridge63@example.com,+1 555-0155,SG,2025-09-30,2383.00,cancelled  ,"fragile, handle with care"
+ORD-10058,Dara Grantley,dara.grantley33@example.com  ,+44 7700 900312,GB,2025-08-25,2389,Cancelled,gift wrap
+ORD-10189, Cato Dunmore,CATO.DUNMORE18@EXAMPLE.COM,,US,05 Mar 2025,"€1,352.89",cancelled,"fragile, handle with care"
+ORD-10084, Brenn Ashdown,BRENN.ASHDOWN4@EXAMPLE.COM,+44 7700 900932,GB,07 Jun 2025,1892.46,refunded,
+ORD-10254,Imra Thistlewood  , imra.thistlewood97@example.com,,US,10/03/2025,"£ 2,986.85",CANCELLED  ,
+ORD-10165, Joss Dunmore,joss.dunmore34@example.com,+1 555-0110,US,2025-06-19,"$2,098.64",PAID  ,leave at front desk
+ORD-10251,Joss Pennywise,joss.pennywise4@example.com,+44 7700 900128,GB,2025-12-27,180.47, Pending,
+ORD-10109,Gavri Ingram,gavri.ingram30@example.com,+91 00000 43052,IN,26 Jul 2025,"€1,072.46",Cancelled,no substitutions
+ORD-10205 , Gavri Larkspur,gavri.larkspur91@example.com,+91 00000 53581,IN,2025-05-10,"$1,928.06",refunded  ,
+ORD-10196,Gavri Northcott, gavri.northcott73@example.com,+44 7700 900482,GB,2025-12-15,"$4,773.72",REFUNDED,"delivery window 9-12, weekdays"
+ORD-10016,Brenn Larkspur,brenn.larkspur35@example.com,+44 7700 900776,DE,2025-01-04, 3919.22,pending,invoice needed
+ORD-20051,Imra Ingram,imra.ingram29@example.com,+44 7700 900151,FR,2025-06-19,2912,PROCESSING,repeat customer
+ORD-10038,Pavel Holloway,pavel.holloway59@example.com,+44 7700 900179,DE,2025-08-10,"$3,483.00",paid,call before delivery
+ORD-10181,Nolan Fairbarn,nolan.fairbarn52@example.com,+44 7700 900195,DE,20 Aug 2025,4290.28,Shipped,invoice needed
+ORD-10122, Nolan Grantley ,nolan.grantley37@example.com,+91 00000 57321,IN,14 Sep 2025,671.66,Paid,no substitutions
+ORD-10232,Xavi Eastlake,xavi.eastlake25@example.com,+44 7700 900929,FR,2025-09-16,446,PAID  ,
+ORD-10298, Nolan Kestrel,nolan.kestrel48@example.com,+44 7700 900595,FR,23/10/2025,"1,617.80", Cancelled,"fragile, handle with care"
+ORD-10123,Mira Jessop,mira.jessop8@example.com  ,,IN,28/04/2025,"$4,691.90",Shipped,
+ORD-10229,Brenn Oakhurst,brenn.oakhurst5@example.com,+91 00000 67662,IN,06 Aug 2025," 3,422.51 ",pending,second order this month
+ORD-10079,Nolan Kestrel,nolan.kestrel68@example.com,+91 00000 72043,IN,06 Mar 2025, 2501 ,shipped,leave at front desk
+ORD-10065, Dara Bellweather,dara.bellweather11@example.com,,SG,31 Mar 2025, £ 470.52 ,refunded,no substitutions
+ORD-10142,Elio Holloway,ELIO.HOLLOWAY55@EXAMPLE.COM,+44 7700 900366,DE,19/07/2025,"3,505.74",refunded  ,call before delivery
+ORD-10090,Kiva Eastlake  ,kiva.eastlake28@example.com  ,+1 555-0155,SG,21 May 2025,2437.15,shipped,"delivery window 9-12, weekdays"
+ORD-10238,Orla Pennywise,orla.pennywise92@example.com,+44 7700 900106,GB,21/09/2025,3260,cancelled,invoice needed
+ORD-10236,Brenn Fairbarn, brenn.fairbarn9@example.com,+44 7700 900459,GB,17/08/2025," 2,251.34",shipped,second order this month
+ORD-10162,Imra Oakhurst,imra.oakhurst11@example.com,+1 555-0174,SG,24 Aug 2025," $1,254.14",refunded,leave at front desk
+ORD-10150, Alda Pennywise,alda.pennywise18@example.com,+1 555-0165,SG,2025-08-24,$250.91,refunded,repeat customer
+ORD-10050,Kiva Corvane, kiva.corvane3@example.com ,+1 555-0145,US,10/03/2025,"$3,785.44",cancelled,office address
+ORD-10104,Xavi Ashdown,xavi.ashdown92@example.com,+1 555-0126,SG,18 Apr 2025,£ 959.70,pending,second order this month
+ORD-10196,Gavri Northcott, gavri.northcott73@example.com,+44 7700 900482,GB,2025-12-15,"$4,773.72",REFUNDED,"delivery window 9-12, weekdays"
+ORD-10016,Brenn Larkspur,brenn.larkspur35@example.com,+44 7700 900776,DE,2025-01-04, 3919.22,pending,invoice needed
+ORD-10228,Quin Ravenhill,quin.ravenhill21@example.com,+1 555-0175,US,22 Jul 2025,"€4,794.86",Shipped,leave at front desk
+ORD-10001 ,Pavel Kestrel,pavel.kestrel37@example.com,+1 555-0127,SG,2025-11-28,"$2,161.97", shipped ,repeat customer
+ORD-20010,Xavi Thistlewood,a@b,+1 555-0145,SG,29 Jun 2025,4732  ,pending,gift wrap
+ORD-10194,Soren Holloway,soren.holloway45@example.com,+1 555-0191,US,14/12/2025,2941.93, pending,leave at front desk
+ORD-10243,Quin Stonebridge,QUIN.STONEBRIDGE63@EXAMPLE.COM,+1 555-0196,SG,2025-10-09,3710,Pending,"fragile, handle with care"
+ORD-10230,Brenn Grantley,brenn.grantley27@example.com,+44 7700 900219,DE,2025-01-15,2177.97,paid,
+ORD-10043,Orla Oakhurst,orla.oakhurst23@example.com,+1 555-0182,US,22/08/2025,"$3,548.76",refunded,
+ORD-10198,Lorn Holloway,LORN.HOLLOWAY66@EXAMPLE.COM,+44 7700 900833,FR,17 Jun 2025,"$2,323.40",CANCELLED,office address
+ORD-20028,Joss Jessop,Joss.jessop12@example.com,+1 555-0172,SG,05-03-2025, 870.72,cancelled,"asked for ""express"" shipping"
+ORD-10024,Uma Jessop  ,uma.jessop66@example.com  ,+1 555-0160,SG,2025-05-20,649.63,shipped,invoice needed
+ORD-10266, Kiva Bellweather,kiva.bellweather47@example.com,,FR,17/12/2025,"€1,117.70",cancelled,call before delivery
+ORD-10229 ,Brenn Oakhurst,brenn.oakhurst5@example.com,+91 00000 67662,IN,06 Aug 2025," 3,422.51 ",pending,second order this month
+ORD-10004,Gavri Stonebridge,gavri.stonebridge43@example.com,+44 7700 900113,FR,28 Sep 2025,"£ 2,317.41",shipped,"delivery window 9-12, weekdays"
+ORD-10241,Kiva Jessop,kiva.jessop64@example.com,,IN,14/10/2025, 1082,shipped,
+ORD-10165, Joss Dunmore,joss.dunmore34@example.com,+1 555-0110,US,2025-06-19,"$2,098.64",PAID  ,leave at front desk
+ORD-10082,Pavel Marlowe,pavel.marlowe17@example.com,+44 7700 900609,GB,24/12/2025,3767,shipped,
+,Lorn Quillfeather, lorn.quillfeather15@example.com,+44 7700 900135,FR,16 Sep 2025,"4,775.09", Cancelled ,invoice needed
+ORD-10141,Rhea Bellweather, rhea.bellweather31@example.com,+44 7700 900919,GB,2025-08-19,2320,PENDING,
+ORD-10172,Lorn Grantley, LORN.GRANTLEY12@EXAMPLE.COM,+44 7700 900371,DE,16/10/2025,573.19,Pending,"delivery window 9-12, weekdays"
+ORD-10077,Lorn Pennywise,lorn.pennywise13@example.com,+44 7700 900766,DE,10/03/2025,2372.00, refunded,
+ORD-20055, Nolan Jessop,nolan.jessop76@example.com,+1 555-0192,SG,2025-03-23,"4,219.07",complete,"delivery window 9-12, weekdays"
+ORD-10201,Imra Oakhurst,imra.oakhurst94@example.com,+1 555-0166,SG,09 Aug 2025,"$3,758.12", cancelled,
+ORD-10274,Dara Bellweather,dara.bellweather15@example.com,+91 00000 40362,IN,31 May 2025,£ 22.76,Paid,
+ORD-10120,Lorn Pennywise,lorn.pennywise58@example.com,+1 555-0110,SG,2025-06-05,390,CANCELLED,second order this month
+ORD-10127,Elio Kestrel,elio.kestrel95@example.com,+44 7700 900520,FR,29/04/2025, £ 371.32,pending,leave at front desk
+,Lorn Northcott,lorn.northcott97@example.com  ,+1 555-0116,SG,15/08/2025,4551,shipped  ,"fragile, handle with care"
+ORD-10166,Pavel Thistlewood,Pavel.thistlewood84@example.com,+44 7700 900444,FR,20 Apr 2025,"£ 3,014.84",paid,gift wrap
+ORD-10261,Wren Fairbarn,WREN.FAIRBARN73@EXAMPLE.COM,+44 7700 900358,GB,2025-07-21,"$4,748.88",CANCELLED,
+ORD-10117,Quin Corvane,quin.corvane26@example.com  ,+44 7700 900382,FR,06 May 2025,69.90, refunded,"fragile, handle with care"
+ORD-20054,Soren Corvane,SOREN.CORVANE41@EXAMPLE.COM,+44 7700 900511,FR,2025-11-08,762,unknown,
+ORD-10301,Uma Corvane,uma.corvane19@example.com,+91 00000 83791,IN,01 Jun 2025,"£ 2,975.60",pending,
+ORD-10184,Tali Ravenhill,tali.ravenhill5@example.com,+44 7700 900847,DE,2025-10-13,"€1,827.06",Shipped,
+ORD-10262,Mira Grantley,mira.grantley58@example.com,+44 7700 900137,FR,19 Apr 2025,"£ 4,361.95",SHIPPED,
+ORD-10302,Gavri Corvane,gavri.corvane70@example.com,+44 7700 900922,GB,08 Aug 2025,"3,885.49",shipped,"fragile, handle with care"
+ORD-10225,Gavri Corvane,gavri.corvane93@example.com,+1 555-0122,US,25 Oct 2025,"$2,673.12",refunded,
+ORD-10060,Lorn Quillfeather,lorn.quillfeather30@example.com,+44 7700 900561,FR,05/07/2025,2423.73,REFUNDED,leave at front desk
+ORD-10303,Imra Kestrel,imra.kestrel31@example.com,+1 555-0117,US,13/05/2025,4201.40,cancelled,
+ORD-10105, Hale Northcott,HALE.NORTHCOTT81@EXAMPLE.COM,+91 00000 57695,IN,24 May 2025,"€3,001.38",Cancelled,no substitutions
+ORD-10015,Mira Ashdown,mira.ashdown68@example.com,+44 7700 900126,DE,21/03/2025,777.23,cancelled,call before delivery
+ORD-10036,Pavel Grantley,pavel.grantley85@example.com,+91 00000 19067,IN,2025-01-16,137.01, Cancelled ,repeat customer
+ORD-10151,Soren Stonebridge,soren.stonebridge52@example.com,+44 7700 900845,GB,13/07/2025, 1690.99,pending,repeat customer
+ORD-20044,Wren Marlowe,wren.marlowe74@example.com,,SG,09/05/2025,-75.25, cancelled,
+ORD-10211,Elio Marlowe,ELIO.MARLOWE78@EXAMPLE.COM,+44 7700 900174,GB,18/11/2025,"€4,182.98", pending ,
+ORD-10098,Nolan Holloway,nolan.holloway43@example.com,+44 7700 900993,GB,27 Apr 2025," £ 4,432.06",SHIPPED,invoice needed
+ORD-10059,Orla Fairbarn,orla.fairbarn58@example.com,+1 555-0178,SG,2025-06-11,"$4,099.33",paid,"delivery window 9-12, weekdays"
+ORD-10233,Cato Ashdown, cato.ashdown15@example.com,+44 7700 900211,FR,06/01/2025,4518.06  ,Paid,repeat customer
+ORD-10086,Vance Holloway,vance.holloway43@example.com,+91 00000 41419,IN,15 May 2025,"€1,173.31",cancelled,invoice needed
+ORD-10274,Dara Bellweather,dara.bellweather15@example.com,+91 00000 40362,IN,31 May 2025,£ 22.76,Paid,
+ORD-10036,Pavel Grantley,pavel.grantley85@example.com,+91 00000 19067,IN,2025-01-16,137.01, Cancelled ,repeat customer
+ ORD-10127,Elio Kestrel,elio.kestrel95@example.com,+44 7700 900520,FR,29/04/2025, £ 371.32,pending,leave at front desk
+ORD-10105, Hale Northcott,HALE.NORTHCOTT81@EXAMPLE.COM,+91 00000 57695,IN,24 May 2025,"€3,001.38",Cancelled,no substitutions

@@ -25,6 +25,7 @@ from src.auth_routes import router as auth_router
 from src.config import PROJECT_ROOT, get_settings
 from src.database import check_connection
 from src.entra_routes import router as entra_router
+from src.pii_guard import redact_pii
 from src.rag_service import ask
 from src.record_routes import router as record_router
 from src.upload_routes import router as upload_router
@@ -152,19 +153,28 @@ class RequestIdFilter(logging.Filter):
 
 
 class JsonFormatter(logging.Formatter):
-    """Format log records as JSON."""
+    """Format log records as JSON with PII redaction."""
+
+    @staticmethod
+    def _safe_redact(value: str) -> str:
+        """Redact PII without allowing detector failures to break logging."""
+        try:
+            return redact_pii(value)
+        except Exception:
+            return "[LOG_CONTENT_REDACTED]"
 
     def format(self, record):
         log_data = {
             "timestamp": datetime.now(UTC).isoformat(),
             "level": record.levelname,
             "logger": record.name,
-            "message": record.getMessage(),
+            "message": self._safe_redact(record.getMessage()),
             "request_id": getattr(record, "request_id", "startup"),
         }
 
         if record.exc_info:
-            log_data["exception"] = self.formatException(record.exc_info)
+            exception_text = self.formatException(record.exc_info)
+            log_data["exception"] = self._safe_redact(exception_text)
 
         return json.dumps(log_data)
 
