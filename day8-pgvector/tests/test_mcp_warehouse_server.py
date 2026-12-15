@@ -3,6 +3,7 @@
 import asyncio
 
 import pytest
+from pydantic import SecretStr
 from src.config import Settings
 from src.entra_auth import EntraAuthenticationError
 from src.mcp_warehouse_server import (
@@ -121,7 +122,7 @@ def test_server_uses_local_verifier_only_in_development(monkeypatch):
         database_url="postgresql://test:test@localhost/test",
         environment="development",
         local_mcp_auth_enabled=True,
-        local_mcp_auth_secret="day25-local-development-" + "secret-32chars",
+        local_mcp_auth_secret=SecretStr("day25-local-development-secret-32chars"),
         entra_mcp_resource_url="http://localhost:8001",
     )
 
@@ -141,7 +142,7 @@ def test_server_rejects_local_auth_outside_development(monkeypatch):
         database_url="postgresql://test:test@localhost/test",
         environment="production",
         local_mcp_auth_enabled=True,
-        local_mcp_auth_secret="day25-local-development-" + "secret-32chars",
+        local_mcp_auth_secret=SecretStr("day25-local-development-secret-32chars"),
     )
 
     monkeypatch.setattr(
