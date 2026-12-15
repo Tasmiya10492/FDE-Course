@@ -48,7 +48,7 @@ def evaluate_question(
             {
                 "chunk_id": chunk["id"],
                 "source": chunk["source"],
-                "distance": round(chunk["distance"], 4),
+                "distance": round(float(chunk["distance"]), 4),
             }
             for chunk in retrieved
         ],
@@ -62,7 +62,8 @@ def evaluate_question(
             for k in (1, 3, 5)
         }
     else:
-        nearest_distance = retrieved[0]["distance"] if retrieved else None
+        # Convert the retrieved distance to a number before calculations.
+        nearest_distance = float(retrieved[0]["distance"]) if retrieved else None
         result["nearest_distance"] = (
             round(nearest_distance, 4) if nearest_distance is not None else None
         )
