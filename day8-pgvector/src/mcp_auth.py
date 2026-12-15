@@ -1,12 +1,16 @@
 """Microsoft Entra authentication for governed MCP tools."""
 
 import asyncio
+import time
 from dataclasses import dataclass
 from uuid import UUID
 
+import jwt
+from jwt import InvalidTokenError
 from mcp.server.auth.middleware.auth_context import get_access_token
 from mcp.server.auth.provider import AccessToken
 
+from src.config import Settings, get_settings
 from src.database import get_connection
 from src.entra_auth import (
     EntraAuthenticationError,
@@ -62,6 +66,63 @@ class EntraTokenVerifier:
         )
 
 
+class LocalMCPTokenVerifier:
+    """Verify short-lived local JWTs for development-only MCP testing."""
+
+    ISSUER = "http://localhost:8001/local-issuer"
+    AUDIENCE = "fieldready-governed-mcp"
+
+    def __init__(self, settings: Settings | None = None) -> None:
+        """Require explicit local authentication and a strong development secret."""
+        self.settings = settings or get_settings()
+
+        # Never permit locally signed tokens in a production environment.
+        if self.settings.environment == "production":
+            raise ValueError("Local MCP authentication is forbidden in production.")
+
+        if not self.settings.local_mcp_auth_enabled:
+            raise ValueError("Local MCP authentication is disabled.")
+
+        secret = self.settings.local_mcp_auth_secret.get_secret_value()
+        if len(secret) < 32:
+            raise ValueError("Local MCP authentication secret must be at least 32 characters.")
+
+        self.secret = secret
+
+    async def verify_token(self, token: str) -> AccessToken | None:
+        """Verify signature and required claims before creating an MCP access token."""
+        try:
+            # Pin the algorithm to HS256; never trust the token's algorithm header.
+            claims = jwt.decode(
+                token,
+                self.secret,
+                algorithms=["HS256"],
+                issuer=self.ISSUER,
+                audience=self.AUDIENCE,
+                options={"require": ["exp", "iat", "iss", "aud", "tid", "oid"]},
+            )
+
+            UUID(claims["tid"])
+            object_id = UUID(claims["oid"])
+            expires_at = int(claims["exp"])
+
+            if expires_at <= int(time.time()):
+                return None
+
+        except InvalidTokenError, KeyError, TypeError, ValueError:
+            return None
+
+        return AccessToken(
+            token=token,
+            client_id="fieldready-local-test-client",
+            scopes=["mcp.read"],
+            expires_at=expires_at,
+            resource=self.AUDIENCE,
+            subject=str(object_id),
+            claims=claims,
+        )
+
+
 def get_authenticated_mcp_user() -> AuthenticatedMCPUser:
     """Resolve the verified MCP caller to an existing HR application user."""
     access_token = get_access_token()
@@ -75,6 +136,7 @@ def get_authenticated_mcp_user() -> AuthenticatedMCPUser:
         raise MCPAuthenticationError("Verified identity claims are unavailable")
 
     try:
+        # Extract tenant and object IDs for the linked-identity database lookup.
         tenant_id = UUID(claims["tid"])
         object_id = UUID(claims["oid"])
     except (KeyError, TypeError, ValueError) as exc:

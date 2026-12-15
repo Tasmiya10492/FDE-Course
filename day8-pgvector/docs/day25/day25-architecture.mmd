@@ -1,0 +1,14 @@
+flowchart TD
+    U[User] --> E[Microsoft Entra ID]
+    E -->|Production SSO token| N[n8n Orchestrator]
+    N --> A[SSO-protected FastAPI]
+    N --> M[Governed MCP Server]
+    A --> R[HR RAG / Policy API]
+    M --> V[Token verification]
+    V --> I[Database identity and role lookup]
+    I --> G[RBAC and approved-query governance]
+    G --> W[Warehouse connector]
+    W --> S[Snowflake / Demo backend]
+    M --> L[Audit events]
+
+    D[Local development JWT simulation] -.->|Development only| V
