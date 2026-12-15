@@ -5,9 +5,11 @@ import csv
 import json
 import re
 from collections import Counter
-from datetime import datetime
+from collections.abc import Mapping
+from datetime import date, datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from typing import TypedDict
 
 from src.database import get_connection
 
@@ -18,12 +20,25 @@ VALID_STATUSES = {"pending", "paid", "shipped", "cancelled", "refunded"}
 EMAIL_PATTERN = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
 
 
+# Describe the normalized order returned after successful validation.
+class ValidatedOrder(TypedDict):
+    order_id: str
+    customer_name: str
+    customer_email: str
+    phone: str
+    country: str
+    order_date: date
+    amount: Decimal
+    status: str
+    notes: str
+
+
 def clean(value: str | None) -> str:
     """Trim a CSV value and safely handle missing cells."""
     return (value or "").strip()
 
 
-def parse_order_date(value: str) -> datetime.date | None:
+def parse_order_date(value: str) -> date | None:
     """Accept the three required date formats and reject invalid dates."""
     for date_format in ("%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"):
         try:
@@ -60,7 +75,7 @@ def mask_phone(value: str) -> str:
     return f"***{digits[-4:]}" if digits else "[REDACTED_PHONE]"
 
 
-def mask_rejected_row(row: dict[str, str | None]) -> dict[str, str]:
+def mask_rejected_row(row: Mapping[str, str | None]) -> dict[str, str]:
     """Mask personal contact fields before rejected data reaches PostgreSQL."""
     masked = {key: clean(value) for key, value in row.items()}
     masked["customer_email"] = mask_email(masked["customer_email"])
@@ -68,7 +83,9 @@ def mask_rejected_row(row: dict[str, str | None]) -> dict[str, str]:
     return masked
 
 
-def validate_row(row: dict[str, str | None]) -> tuple[str | None, dict | None]:
+def validate_row(
+    row: Mapping[str, str | None],
+) -> tuple[str | None, ValidatedOrder | None]:
     """Return the first validation failure, or normalized order values."""
     order_id = clean(row.get("order_id")).upper()
     if not order_id:
@@ -139,6 +156,10 @@ def load_orders(csv_path: Path) -> dict:
                     ),
                 )
                 continue
+
+            # Ensure validation produced a complete order.
+            if order is None:
+                raise RuntimeError("Validation returned no order without a rejection.")
 
             cursor = connection.execute(
                 """

@@ -42,7 +42,7 @@ def test_empty_text_is_preserved():
 def test_non_string_input_is_rejected():
     """Require callers to pass text explicitly."""
     with pytest.raises(TypeError, match="must be a string"):
-        redact_pii(None)
+        redact_pii(None)  # type: ignore[arg-type]
 
 
 def test_redacts_person_name():

@@ -8,7 +8,7 @@ from scripts.load_orders import (
 )
 
 
-def valid_row():
+def valid_row() -> dict[str, str | None]:
     """Return a synthetic row that passes all five validation checks."""
     return {
         "order_id": " ord-100 ",
@@ -28,6 +28,7 @@ def test_valid_row_is_normalized():
     reason, order = validate_row(valid_row())
 
     assert reason is None
+    assert order is not None
     assert order["order_id"] == "ORD-100"
     assert order["status"] == "paid"
     assert str(order["order_date"]) == "2025-12-15"
@@ -85,7 +86,9 @@ def test_rejected_row_masks_email_and_phone():
 
     assert masked["customer_email"] == "a***@example.test"
     assert masked["phone"] == "***3210"
+    assert row["customer_email"] is not None
     assert row["customer_email"] not in str(masked)
+    assert row["phone"] is not None
     assert row["phone"] not in str(masked)
 
 
@@ -102,4 +105,6 @@ def test_order_ids_ignore_case_and_surrounding_spaces():
 
     assert first_reason is None
     assert second_reason is None
+    assert first_order is not None
+    assert second_order is not None
     assert first_order["order_id"] == second_order["order_id"]
