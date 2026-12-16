@@ -1,0 +1,363 @@
+{
+  "title": "Day 26 HR Policy Retrieval Golden Set",
+  "tenant_id": "tenant_eval",
+  "user_roles": [
+    "HR"
+  ],
+  "retrieval_limit": 5,
+  "questions": [
+    {
+      "id": "GQ01",
+      "question": "Who is eligible to apply for annual leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        86
+      ],
+      "expected_sources": [
+        "HR001.txt"
+      ]
+    },
+    {
+      "id": "GQ02",
+      "question": "What factors determine the number of annual leave days?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        94
+      ],
+      "expected_sources": [
+        "HR002.txt"
+      ]
+    },
+    {
+      "id": "GQ03",
+      "question": "What information must an annual leave request include?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        101
+      ],
+      "expected_sources": [
+        "HR003.txt"
+      ]
+    },
+    {
+      "id": "GQ04",
+      "question": "What factors does a manager consider when reviewing leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        108
+      ],
+      "expected_sources": [
+        "HR004.txt"
+      ]
+    },
+    {
+      "id": "GQ05",
+      "question": "How should an employee cancel approved leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        115
+      ],
+      "expected_sources": [
+        "HR005.txt"
+      ]
+    },
+    {
+      "id": "GQ06",
+      "question": "What determines sick leave eligibility?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        122
+      ],
+      "expected_sources": [
+        "HR006.txt"
+      ]
+    },
+    {
+      "id": "GQ07",
+      "question": "When may an employee need to submit medical documentation for sick leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        129
+      ],
+      "expected_sources": [
+        "HR007.txt"
+      ]
+    },
+    {
+      "id": "GQ08",
+      "question": "Under what circumstances can emergency leave be requested?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        136
+      ],
+      "expected_sources": [
+        "HR008.txt"
+      ]
+    },
+    {
+      "id": "GQ09",
+      "question": "What should employees contact HR to understand about maternity leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        144
+      ],
+      "expected_sources": [
+        "HR009.txt"
+      ]
+    },
+    {
+      "id": "GQ10",
+      "question": "What dates should a paternity leave request include?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        152
+      ],
+      "expected_sources": [
+        "HR010.txt"
+      ]
+    },
+    {
+      "id": "GQ11",
+      "question": "When may an employee request unpaid leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        157
+      ],
+      "expected_sources": [
+        "HR011.txt"
+      ]
+    },
+    {
+      "id": "GQ12",
+      "question": "Where should employees check public holiday dates?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        165
+      ],
+      "expected_sources": [
+        "HR012.txt"
+      ]
+    },
+    {
+      "id": "GQ13",
+      "question": "What is the company Wi-Fi password?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "expected_sources": []
+    },
+    {
+      "id": "GQ14",
+      "question": "What is the exact number of annual leave days granted to every employee?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "expected_sources": []
+    },
+    {
+      "id": "GQ15",
+      "question": "What is the exact number of sick leave days available to every employee?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "expected_sources": []
+    },
+    {
+      "id": "GQ16",
+      "question": "What should new employees review before applying for annual leave?",
+      "expected_chunk_ids": [
+        87
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ17",
+      "question": "Where must employees submit their annual leave requests?",
+      "expected_chunk_ids": [
+        88
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ18",
+      "question": "Who is responsible for reviewing and approving annual leave requests?",
+      "expected_chunk_ids": [
+        89
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ19",
+      "question": "Where can employees see their available leave balance?",
+      "expected_chunk_ids": [
+        95
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ20",
+      "question": "Which department should employees contact about leave entitlement questions?",
+      "expected_chunk_ids": [
+        96
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ21",
+      "question": "Why are employees encouraged to submit annual leave requests in advance?",
+      "expected_chunk_ids": [
+        102
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ22",
+      "question": "Does submitting an annual leave request mean it is automatically approved?",
+      "expected_chunk_ids": [
+        103
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ23",
+      "question": "Who reviews an employee's leave request?",
+      "expected_chunk_ids": [
+        107
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ24",
+      "question": "Where are approved leave requests updated?",
+      "expected_chunk_ids": [
+        109
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ25",
+      "question": "What should a manager communicate when rejecting a leave request?",
+      "expected_chunk_ids": [
+        110
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ26",
+      "question": "How can employees verify that their leave cancellation was approved?",
+      "expected_chunk_ids": [
+        117
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ27",
+      "question": "Who should an employee contact if the HR portal does not offer a cancellation option?",
+      "expected_chunk_ids": [
+        118
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ28",
+      "question": "Who should an employee notify when illness prevents them from attending work?",
+      "expected_chunk_ids": [
+        123
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ29",
+      "question": "What determines an employee's sick leave eligibility and available days?",
+      "expected_chunk_ids": [
+        124
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ30",
+      "question": "How should a required medical certificate be submitted?",
+      "expected_chunk_ids": [
+        130
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ31",
+      "question": "What should employees do if they cannot immediately provide sick leave documentation?",
+      "expected_chunk_ids": [
+        131
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ32",
+      "question": "Who reviews submitted sick leave documents?",
+      "expected_chunk_ids": [
+        132
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ33",
+      "question": "Who should employees notify about an emergency leave situation?",
+      "expected_chunk_ids": [
+        137
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ34",
+      "question": "Where should an emergency leave request be submitted when practical?",
+      "expected_chunk_ids": [
+        138
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ35",
+      "question": "Which parties review an emergency leave request?",
+      "expected_chunk_ids": [
+        139
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ36",
+      "question": "Under what rules may eligible employees apply for maternity leave?",
+      "expected_chunk_ids": [
+        143
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ37",
+      "question": "Who should an employee coordinate with before planned maternity leave?",
+      "expected_chunk_ids": [
+        145
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ38",
+      "question": "What does the company publish for each applicable location to show public holidays?",
+      "expected_chunk_ids": [
+        164
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ39",
+      "question": "What process should employees follow if they are required to work on a public holiday?",
+      "expected_chunk_ids": [
+        166
+      ],
+      "answerable": true
+    },
+    {
+      "id": "GQ40",
+      "question": "Who should employees contact about public holiday schedules?",
+      "expected_chunk_ids": [
+        167
+      ],
+      "answerable": true
+    }
+  ]
+}
