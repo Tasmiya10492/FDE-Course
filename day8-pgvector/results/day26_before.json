@@ -1,0 +1,1493 @@
+{
+  "dataset": "data/day26_golden_set.json",
+  "tenant_id": "tenant_eval",
+  "user_roles": [
+    "HR"
+  ],
+  "retrieval_limit": 5,
+  "total_questions": 40,
+  "answerable_questions": 37,
+  "unanswerable_questions": 3,
+  "metrics": {
+    "recall_at_1": 0.5946,
+    "recall_at_3": 0.8108,
+    "recall_at_5": 0.8649,
+    "mrr_at_5": 0.6955
+  },
+  "questions": [
+    {
+      "id": "GQ01",
+      "question": "Who is eligible to apply for annual leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        86
+      ],
+      "retrieved": [
+        {
+          "id": 86,
+          "source": "HR001.txt",
+          "distance": 0.1090019486538244
+        },
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.13153170991578833
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.13942116498931856
+        },
+        {
+          "id": 91,
+          "source": "HR002.txt",
+          "distance": 0.21546967945038176
+        },
+        {
+          "id": 93,
+          "source": "HR002.txt",
+          "distance": 0.22542964654273934
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 1904.66
+    },
+    {
+      "id": "GQ02",
+      "question": "What factors determine the number of annual leave days?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        94
+      ],
+      "retrieved": [
+        {
+          "id": 94,
+          "source": "HR002.txt",
+          "distance": 0.126569718496633
+        },
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.2425692758647171
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.2773483891513414
+        },
+        {
+          "id": 91,
+          "source": "HR002.txt",
+          "distance": 0.2855930924415385
+        },
+        {
+          "id": 86,
+          "source": "HR001.txt",
+          "distance": 0.2907943032278292
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 126.82
+    },
+    {
+      "id": "GQ03",
+      "question": "What information must an annual leave request include?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        101
+      ],
+      "retrieved": [
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.19082355362527548
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.19693645111053837
+        },
+        {
+          "id": 100,
+          "source": "HR003.txt",
+          "distance": 0.19766898141317168
+        },
+        {
+          "id": 88,
+          "source": "HR001.txt",
+          "distance": 0.19968879213595014
+        },
+        {
+          "id": 101,
+          "source": "HR003.txt",
+          "distance": 0.2041032083219052
+        }
+      ],
+      "first_match_rank": 5,
+      "latency_ms": 119.65
+    },
+    {
+      "id": "GQ04",
+      "question": "What factors does a manager consider when reviewing leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        108
+      ],
+      "retrieved": [
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.2085403911583672
+        },
+        {
+          "id": 201,
+          "source": "HR017.txt",
+          "distance": 0.21851205549950337
+        },
+        {
+          "id": 220,
+          "source": "HR020.txt",
+          "distance": 0.2223224374863083
+        },
+        {
+          "id": 173,
+          "source": "HR013.txt",
+          "distance": 0.23807058732226394
+        },
+        {
+          "id": 207,
+          "source": "HR018.txt",
+          "distance": 0.238809367169725
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 117.86
+    },
+    {
+      "id": "GQ05",
+      "question": "How should an employee cancel approved leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        115
+      ],
+      "retrieved": [
+        {
+          "id": 115,
+          "source": "HR005.txt",
+          "distance": 0.1463460333472697
+        },
+        {
+          "id": 117,
+          "source": "HR005.txt",
+          "distance": 0.15750832304406748
+        },
+        {
+          "id": 103,
+          "source": "HR003.txt",
+          "distance": 0.23726155091615464
+        },
+        {
+          "id": 113,
+          "source": "HR005.txt",
+          "distance": 0.2383556196133072
+        },
+        {
+          "id": 220,
+          "source": "HR020.txt",
+          "distance": 0.24541576179358715
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 127.56
+    },
+    {
+      "id": "GQ06",
+      "question": "What determines sick leave eligibility?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        122
+      ],
+      "retrieved": [
+        {
+          "id": 120,
+          "source": "HR006.txt",
+          "distance": 0.13000127553909413
+        },
+        {
+          "id": 124,
+          "source": "HR006.txt",
+          "distance": 0.15793784038320335
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.2083046076206807
+        },
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.2548072034350338
+        },
+        {
+          "id": 127,
+          "source": "HR007.txt",
+          "distance": 0.260602769707973
+        }
+      ],
+      "first_match_rank": 3,
+      "latency_ms": 107.99
+    },
+    {
+      "id": "GQ07",
+      "question": "When may an employee need to submit medical documentation for sick leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        129
+      ],
+      "retrieved": [
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.07860767841339111
+        },
+        {
+          "id": 127,
+          "source": "HR007.txt",
+          "distance": 0.20873001709818073
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.21427523025350526
+        },
+        {
+          "id": 124,
+          "source": "HR006.txt",
+          "distance": 0.24186866421581454
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.24590153967747197
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 176.13
+    },
+    {
+      "id": "GQ08",
+      "question": "Under what circumstances can emergency leave be requested?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        136
+      ],
+      "retrieved": [
+        {
+          "id": 136,
+          "source": "HR008.txt",
+          "distance": 0.11024492321925927
+        },
+        {
+          "id": 134,
+          "source": "HR008.txt",
+          "distance": 0.19615455820013605
+        },
+        {
+          "id": 157,
+          "source": "HR011.txt",
+          "distance": 0.2444459173421466
+        },
+        {
+          "id": 152,
+          "source": "HR010.txt",
+          "distance": 0.2824661640762065
+        },
+        {
+          "id": 151,
+          "source": "HR010.txt",
+          "distance": 0.28869329286573364
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 153.39
+    },
+    {
+      "id": "GQ09",
+      "question": "What should employees contact HR to understand about maternity leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        144
+      ],
+      "retrieved": [
+        {
+          "id": 144,
+          "source": "HR009.txt",
+          "distance": 0.16707268350013071
+        },
+        {
+          "id": 209,
+          "source": "HR018.txt",
+          "distance": 0.18835215985101128
+        },
+        {
+          "id": 151,
+          "source": "HR010.txt",
+          "distance": 0.18945691711218926
+        },
+        {
+          "id": 180,
+          "source": "HR014.txt",
+          "distance": 0.2150770403329546
+        },
+        {
+          "id": 125,
+          "source": "HR006.txt",
+          "distance": 0.2219664521297109
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 145.08
+    },
+    {
+      "id": "GQ10",
+      "question": "What dates should a paternity leave request include?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        152
+      ],
+      "retrieved": [
+        {
+          "id": 101,
+          "source": "HR003.txt",
+          "distance": 0.20030828708854576
+        },
+        {
+          "id": 148,
+          "source": "HR010.txt",
+          "distance": 0.2201053309063865
+        },
+        {
+          "id": 152,
+          "source": "HR010.txt",
+          "distance": 0.24660967391439848
+        },
+        {
+          "id": 150,
+          "source": "HR010.txt",
+          "distance": 0.2711927456373564
+        },
+        {
+          "id": 141,
+          "source": "HR009.txt",
+          "distance": 0.3259575768733882
+        }
+      ],
+      "first_match_rank": 3,
+      "latency_ms": 178.98
+    },
+    {
+      "id": "GQ11",
+      "question": "When may an employee request unpaid leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        157
+      ],
+      "retrieved": [
+        {
+          "id": 157,
+          "source": "HR011.txt",
+          "distance": 0.1030579516464184
+        },
+        {
+          "id": 158,
+          "source": "HR011.txt",
+          "distance": 0.16537854052398182
+        },
+        {
+          "id": 155,
+          "source": "HR011.txt",
+          "distance": 0.22017042106014673
+        },
+        {
+          "id": 185,
+          "source": "HR015.txt",
+          "distance": 0.22321419577512713
+        },
+        {
+          "id": 138,
+          "source": "HR008.txt",
+          "distance": 0.24115456798885648
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 138.19
+    },
+    {
+      "id": "GQ12",
+      "question": "Where should employees check public holiday dates?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        165
+      ],
+      "retrieved": [
+        {
+          "id": 165,
+          "source": "HR012.txt",
+          "distance": 0.09466396633815521
+        },
+        {
+          "id": 166,
+          "source": "HR012.txt",
+          "distance": 0.237832234034989
+        },
+        {
+          "id": 162,
+          "source": "HR012.txt",
+          "distance": 0.2518991823436779
+        },
+        {
+          "id": 167,
+          "source": "HR012.txt",
+          "distance": 0.26066582886415823
+        },
+        {
+          "id": 164,
+          "source": "HR012.txt",
+          "distance": 0.26694993977837256
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 149.21
+    },
+    {
+      "id": "GQ13",
+      "question": "What is the company Wi-Fi password?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "retrieved": [
+        {
+          "id": 208,
+          "source": "HR018.txt",
+          "distance": 0.4436276487860221
+        },
+        {
+          "id": 108,
+          "source": "HR004.txt",
+          "distance": 0.4927388412329772
+        },
+        {
+          "id": 164,
+          "source": "HR012.txt",
+          "distance": 0.4935010942523196
+        },
+        {
+          "id": 95,
+          "source": "HR002.txt",
+          "distance": 0.4946381129304561
+        },
+        {
+          "id": 151,
+          "source": "HR010.txt",
+          "distance": 0.49484717723063876
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 170.09
+    },
+    {
+      "id": "GQ14",
+      "question": "What is the exact number of annual leave days granted to every employee?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "retrieved": [
+        {
+          "id": 94,
+          "source": "HR002.txt",
+          "distance": 0.1290843640664895
+        },
+        {
+          "id": 93,
+          "source": "HR002.txt",
+          "distance": 0.2185478285436817
+        },
+        {
+          "id": 86,
+          "source": "HR001.txt",
+          "distance": 0.2410207124874374
+        },
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.24230758261221663
+        },
+        {
+          "id": 192,
+          "source": "HR016.txt",
+          "distance": 0.2544064359645617
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 133.64
+    },
+    {
+      "id": "GQ15",
+      "question": "What is the exact number of sick leave days available to every employee?",
+      "answerable": false,
+      "expected_chunk_ids": [],
+      "retrieved": [
+        {
+          "id": 124,
+          "source": "HR006.txt",
+          "distance": 0.16743741396058842
+        },
+        {
+          "id": 120,
+          "source": "HR006.txt",
+          "distance": 0.24165515651372915
+        },
+        {
+          "id": 125,
+          "source": "HR006.txt",
+          "distance": 0.2506376058243265
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.252357133084108
+        },
+        {
+          "id": 94,
+          "source": "HR002.txt",
+          "distance": 0.25291709723586586
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 179.18
+    },
+    {
+      "id": "GQ16",
+      "question": "What should new employees review before applying for annual leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        87
+      ],
+      "retrieved": [
+        {
+          "id": 173,
+          "source": "HR013.txt",
+          "distance": 0.2160351719782606
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.21888246198606687
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.21928401108277595
+        },
+        {
+          "id": 86,
+          "source": "HR001.txt",
+          "distance": 0.24854394845582362
+        },
+        {
+          "id": 87,
+          "source": "HR001.txt",
+          "distance": 0.2612753263435311
+        }
+      ],
+      "first_match_rank": 5,
+      "latency_ms": 167.02
+    },
+    {
+      "id": "GQ17",
+      "question": "Where must employees submit their annual leave requests?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        88
+      ],
+      "retrieved": [
+        {
+          "id": 100,
+          "source": "HR003.txt",
+          "distance": 0.09341620285317864
+        },
+        {
+          "id": 88,
+          "source": "HR001.txt",
+          "distance": 0.12066663750009865
+        },
+        {
+          "id": 138,
+          "source": "HR008.txt",
+          "distance": 0.1902647047445929
+        },
+        {
+          "id": 86,
+          "source": "HR001.txt",
+          "distance": 0.19458010293600958
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.19762032010735198
+        }
+      ],
+      "first_match_rank": 2,
+      "latency_ms": 185.22
+    },
+    {
+      "id": "GQ18",
+      "question": "Who is responsible for reviewing and approving annual leave requests?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        89
+      ],
+      "retrieved": [
+        {
+          "id": 88,
+          "source": "HR001.txt",
+          "distance": 0.1808345935996707
+        },
+        {
+          "id": 100,
+          "source": "HR003.txt",
+          "distance": 0.1865520679642726
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.1922917090853129
+        },
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.2234956229313111
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.22797238193213964
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 153.39
+    },
+    {
+      "id": "GQ19",
+      "question": "Where can employees see their available leave balance?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        95
+      ],
+      "retrieved": [
+        {
+          "id": 95,
+          "source": "HR002.txt",
+          "distance": 0.10945635381581986
+        },
+        {
+          "id": 194,
+          "source": "HR016.txt",
+          "distance": 0.1344022109974563
+        },
+        {
+          "id": 192,
+          "source": "HR016.txt",
+          "distance": 0.14989739362702437
+        },
+        {
+          "id": 173,
+          "source": "HR013.txt",
+          "distance": 0.18980344868183208
+        },
+        {
+          "id": 125,
+          "source": "HR006.txt",
+          "distance": 0.21595935250777265
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 169.27
+    },
+    {
+      "id": "GQ20",
+      "question": "Which department should employees contact about leave entitlement questions?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        96
+      ],
+      "retrieved": [
+        {
+          "id": 96,
+          "source": "HR002.txt",
+          "distance": 0.166324461387663
+        },
+        {
+          "id": 180,
+          "source": "HR014.txt",
+          "distance": 0.20954210957273112
+        },
+        {
+          "id": 151,
+          "source": "HR010.txt",
+          "distance": 0.22748308837010578
+        },
+        {
+          "id": 209,
+          "source": "HR018.txt",
+          "distance": 0.2335806488990566
+        },
+        {
+          "id": 144,
+          "source": "HR009.txt",
+          "distance": 0.25408308280999814
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 195.12
+    },
+    {
+      "id": "GQ21",
+      "question": "Why are employees encouraged to submit annual leave requests in advance?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        102
+      ],
+      "retrieved": [
+        {
+          "id": 100,
+          "source": "HR003.txt",
+          "distance": 0.1562091549821749
+        },
+        {
+          "id": 88,
+          "source": "HR001.txt",
+          "distance": 0.19063541582195642
+        },
+        {
+          "id": 102,
+          "source": "HR003.txt",
+          "distance": 0.2097826364571358
+        },
+        {
+          "id": 138,
+          "source": "HR008.txt",
+          "distance": 0.2169998392164263
+        },
+        {
+          "id": 152,
+          "source": "HR010.txt",
+          "distance": 0.22088991590348417
+        }
+      ],
+      "first_match_rank": 3,
+      "latency_ms": 176.28
+    },
+    {
+      "id": "GQ22",
+      "question": "Does submitting an annual leave request mean it is automatically approved?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        103
+      ],
+      "retrieved": [
+        {
+          "id": 100,
+          "source": "HR003.txt",
+          "distance": 0.21394180836026355
+        },
+        {
+          "id": 88,
+          "source": "HR001.txt",
+          "distance": 0.2166865338869287
+        },
+        {
+          "id": 103,
+          "source": "HR003.txt",
+          "distance": 0.2302767406904378
+        },
+        {
+          "id": 84,
+          "source": "HR001.txt",
+          "distance": 0.23371652853439373
+        },
+        {
+          "id": 98,
+          "source": "HR003.txt",
+          "distance": 0.24045212509931868
+        }
+      ],
+      "first_match_rank": 3,
+      "latency_ms": 178.71
+    },
+    {
+      "id": "GQ23",
+      "question": "Who reviews an employee's leave request?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        107
+      ],
+      "retrieved": [
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.09724232100257302
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.1718359812907554
+        },
+        {
+          "id": 207,
+          "source": "HR018.txt",
+          "distance": 0.19301082483869514
+        },
+        {
+          "id": 201,
+          "source": "HR017.txt",
+          "distance": 0.19763631700920892
+        },
+        {
+          "id": 138,
+          "source": "HR008.txt",
+          "distance": 0.20980665859086078
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 160.83
+    },
+    {
+      "id": "GQ24",
+      "question": "Where are approved leave requests updated?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        109
+      ],
+      "retrieved": [
+        {
+          "id": 109,
+          "source": "HR004.txt",
+          "distance": 0.2527500404119206
+        },
+        {
+          "id": 158,
+          "source": "HR011.txt",
+          "distance": 0.2761299507850308
+        },
+        {
+          "id": 103,
+          "source": "HR003.txt",
+          "distance": 0.2787055803116695
+        },
+        {
+          "id": 152,
+          "source": "HR010.txt",
+          "distance": 0.27922552824019875
+        },
+        {
+          "id": 105,
+          "source": "HR004.txt",
+          "distance": 0.28591028283957043
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 174.74
+    },
+    {
+      "id": "GQ25",
+      "question": "What should a manager communicate when rejecting a leave request?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        110
+      ],
+      "retrieved": [
+        {
+          "id": 110,
+          "source": "HR004.txt",
+          "distance": 0.15768474019219525
+        },
+        {
+          "id": 103,
+          "source": "HR003.txt",
+          "distance": 0.20112323760984052
+        },
+        {
+          "id": 220,
+          "source": "HR020.txt",
+          "distance": 0.20700507331015428
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.23410764655377891
+        },
+        {
+          "id": 113,
+          "source": "HR005.txt",
+          "distance": 0.24292370423925724
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 214.97
+    },
+    {
+      "id": "GQ26",
+      "question": "How can employees verify that their leave cancellation was approved?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        117
+      ],
+      "retrieved": [
+        {
+          "id": 117,
+          "source": "HR005.txt",
+          "distance": 0.12958617563082264
+        },
+        {
+          "id": 115,
+          "source": "HR005.txt",
+          "distance": 0.17195166789186034
+        },
+        {
+          "id": 103,
+          "source": "HR003.txt",
+          "distance": 0.23770824221273812
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.25590968965137517
+        },
+        {
+          "id": 158,
+          "source": "HR011.txt",
+          "distance": 0.26454320723332925
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 170.48
+    },
+    {
+      "id": "GQ27",
+      "question": "Who should an employee contact if the HR portal does not offer a cancellation option?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        118
+      ],
+      "retrieved": [
+        {
+          "id": 118,
+          "source": "HR005.txt",
+          "distance": 0.09046673191989518
+        },
+        {
+          "id": 115,
+          "source": "HR005.txt",
+          "distance": 0.20624359063383357
+        },
+        {
+          "id": 117,
+          "source": "HR005.txt",
+          "distance": 0.22312935570472803
+        },
+        {
+          "id": 221,
+          "source": "HR020.txt",
+          "distance": 0.232819361196974
+        },
+        {
+          "id": 216,
+          "source": "HR019.txt",
+          "distance": 0.24260171172095268
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 133.73
+    },
+    {
+      "id": "GQ28",
+      "question": "Who should an employee notify when illness prevents them from attending work?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        123
+      ],
+      "retrieved": [
+        {
+          "id": 123,
+          "source": "HR006.txt",
+          "distance": 0.18233656356828176
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.19939942347395279
+        },
+        {
+          "id": 214,
+          "source": "HR019.txt",
+          "distance": 0.2156603932380453
+        },
+        {
+          "id": 213,
+          "source": "HR019.txt",
+          "distance": 0.2556006908416536
+        },
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.2587095807444497
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 117.23
+    },
+    {
+      "id": "GQ29",
+      "question": "What determines an employee's sick leave eligibility and available days?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        124
+      ],
+      "retrieved": [
+        {
+          "id": 124,
+          "source": "HR006.txt",
+          "distance": 0.07182887179819053
+        },
+        {
+          "id": 120,
+          "source": "HR006.txt",
+          "distance": 0.17952644824979358
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.18278206227643556
+        },
+        {
+          "id": 192,
+          "source": "HR016.txt",
+          "distance": 0.2173169980834
+        },
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.23815342642705217
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 109.9
+    },
+    {
+      "id": "GQ30",
+      "question": "How should a required medical certificate be submitted?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        130
+      ],
+      "retrieved": [
+        {
+          "id": 130,
+          "source": "HR007.txt",
+          "distance": 0.15217748219690186
+        },
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.32021667247214114
+        },
+        {
+          "id": 146,
+          "source": "HR009.txt",
+          "distance": 0.39287385770649563
+        },
+        {
+          "id": 132,
+          "source": "HR007.txt",
+          "distance": 0.40255860227509754
+        },
+        {
+          "id": 187,
+          "source": "HR015.txt",
+          "distance": 0.41600870561962855
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 106.93
+    },
+    {
+      "id": "GQ31",
+      "question": "What should employees do if they cannot immediately provide sick leave documentation?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        131
+      ],
+      "retrieved": [
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.15722060203552246
+        },
+        {
+          "id": 131,
+          "source": "HR007.txt",
+          "distance": 0.1861966696254188
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.20847897605409693
+        },
+        {
+          "id": 125,
+          "source": "HR006.txt",
+          "distance": 0.2349798083305359
+        },
+        {
+          "id": 127,
+          "source": "HR007.txt",
+          "distance": 0.2416689107812695
+        }
+      ],
+      "first_match_rank": 2,
+      "latency_ms": 107.62
+    },
+    {
+      "id": "GQ32",
+      "question": "Who reviews submitted sick leave documents?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        132
+      ],
+      "retrieved": [
+        {
+          "id": 127,
+          "source": "HR007.txt",
+          "distance": 0.22908789418032305
+        },
+        {
+          "id": 129,
+          "source": "HR007.txt",
+          "distance": 0.23894736302525899
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.27040837020896347
+        },
+        {
+          "id": 120,
+          "source": "HR006.txt",
+          "distance": 0.2757623730272357
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.27590708280162357
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 90.06
+    },
+    {
+      "id": "GQ33",
+      "question": "Who should employees notify about an emergency leave situation?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        137
+      ],
+      "retrieved": [
+        {
+          "id": 136,
+          "source": "HR008.txt",
+          "distance": 0.1520137386231929
+        },
+        {
+          "id": 214,
+          "source": "HR019.txt",
+          "distance": 0.21585841614796497
+        },
+        {
+          "id": 180,
+          "source": "HR014.txt",
+          "distance": 0.22443649113383823
+        },
+        {
+          "id": 123,
+          "source": "HR006.txt",
+          "distance": 0.2282524296784907
+        },
+        {
+          "id": 209,
+          "source": "HR018.txt",
+          "distance": 0.23169655480546925
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 107.44
+    },
+    {
+      "id": "GQ34",
+      "question": "Where should an emergency leave request be submitted when practical?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        138
+      ],
+      "retrieved": [
+        {
+          "id": 136,
+          "source": "HR008.txt",
+          "distance": 0.19120693206772743
+        },
+        {
+          "id": 138,
+          "source": "HR008.txt",
+          "distance": 0.20834298183566757
+        },
+        {
+          "id": 152,
+          "source": "HR010.txt",
+          "distance": 0.2204347182356141
+        },
+        {
+          "id": 134,
+          "source": "HR008.txt",
+          "distance": 0.22550402143662773
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.2581940620639336
+        }
+      ],
+      "first_match_rank": 2,
+      "latency_ms": 114.45
+    },
+    {
+      "id": "GQ35",
+      "question": "Which parties review an emergency leave request?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        139
+      ],
+      "retrieved": [
+        {
+          "id": 134,
+          "source": "HR008.txt",
+          "distance": 0.22423267725591156
+        },
+        {
+          "id": 136,
+          "source": "HR008.txt",
+          "distance": 0.24066331265367868
+        },
+        {
+          "id": 107,
+          "source": "HR004.txt",
+          "distance": 0.2563201662445709
+        },
+        {
+          "id": 200,
+          "source": "HR017.txt",
+          "distance": 0.26374554339648604
+        },
+        {
+          "id": 207,
+          "source": "HR018.txt",
+          "distance": 0.27347703467155826
+        }
+      ],
+      "first_match_rank": null,
+      "latency_ms": 92.87
+    },
+    {
+      "id": "GQ36",
+      "question": "Under what rules may eligible employees apply for maternity leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        143
+      ],
+      "retrieved": [
+        {
+          "id": 143,
+          "source": "HR009.txt",
+          "distance": 0.060386468894813805
+        },
+        {
+          "id": 150,
+          "source": "HR010.txt",
+          "distance": 0.17200790584439873
+        },
+        {
+          "id": 124,
+          "source": "HR006.txt",
+          "distance": 0.24695979921569444
+        },
+        {
+          "id": 122,
+          "source": "HR006.txt",
+          "distance": 0.258936586126466
+        },
+        {
+          "id": 141,
+          "source": "HR009.txt",
+          "distance": 0.261418100464317
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 92.37
+    },
+    {
+      "id": "GQ37",
+      "question": "Who should an employee coordinate with before planned maternity leave?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        145
+      ],
+      "retrieved": [
+        {
+          "id": 145,
+          "source": "HR009.txt",
+          "distance": 0.1975617280096461
+        },
+        {
+          "id": 143,
+          "source": "HR009.txt",
+          "distance": 0.27113464674412024
+        },
+        {
+          "id": 150,
+          "source": "HR010.txt",
+          "distance": 0.3332373896691321
+        },
+        {
+          "id": 141,
+          "source": "HR009.txt",
+          "distance": 0.33795953003742873
+        },
+        {
+          "id": 136,
+          "source": "HR008.txt",
+          "distance": 0.34560265107136456
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 112.1
+    },
+    {
+      "id": "GQ38",
+      "question": "What does the company publish for each applicable location to show public holidays?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        164
+      ],
+      "retrieved": [
+        {
+          "id": 164,
+          "source": "HR012.txt",
+          "distance": 0.11001790852046489
+        },
+        {
+          "id": 162,
+          "source": "HR012.txt",
+          "distance": 0.21676489064796378
+        },
+        {
+          "id": 165,
+          "source": "HR012.txt",
+          "distance": 0.2539621520604597
+        },
+        {
+          "id": 166,
+          "source": "HR012.txt",
+          "distance": 0.29028119002002295
+        },
+        {
+          "id": 167,
+          "source": "HR012.txt",
+          "distance": 0.3124188240834558
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 119.88
+    },
+    {
+      "id": "GQ39",
+      "question": "What process should employees follow if they are required to work on a public holiday?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        166
+      ],
+      "retrieved": [
+        {
+          "id": 166,
+          "source": "HR012.txt",
+          "distance": 0.11700470650252182
+        },
+        {
+          "id": 165,
+          "source": "HR012.txt",
+          "distance": 0.1777979837535596
+        },
+        {
+          "id": 167,
+          "source": "HR012.txt",
+          "distance": 0.25502304583094615
+        },
+        {
+          "id": 162,
+          "source": "HR012.txt",
+          "distance": 0.25556443598481204
+        },
+        {
+          "id": 185,
+          "source": "HR015.txt",
+          "distance": 0.30116454951973337
+        }
+      ],
+      "first_match_rank": 1,
+      "latency_ms": 135.17
+    },
+    {
+      "id": "GQ40",
+      "question": "Who should employees contact about public holiday schedules?",
+      "answerable": true,
+      "expected_chunk_ids": [
+        167
+      ],
+      "retrieved": [
+        {
+          "id": 165,
+          "source": "HR012.txt",
+          "distance": 0.18170997224320273
+        },
+        {
+          "id": 167,
+          "source": "HR012.txt",
+          "distance": 0.19746115177378754
+        },
+        {
+          "id": 166,
+          "source": "HR012.txt",
+          "distance": 0.212535376120641
+        },
+        {
+          "id": 162,
+          "source": "HR012.txt",
+          "distance": 0.2906135167884223
+        },
+        {
+          "id": 164,
+          "source": "HR012.txt",
+          "distance": 0.29749219819297723
+        }
+      ],
+      "first_match_rank": 2,
+      "latency_ms": 112.25
+    }
+  ]
+}
