@@ -1,0 +1,128 @@
+{
+  "dataset": "Day 27 HR answer evaluation",
+  "model": "qwen3.5:2b",
+  "judge_version": 4,
+  "total": 15,
+  "results": [
+    {
+      "id": "A01",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context regarding eligibility periods and the requirement for new employees to check terms before applying."
+      }
+    },
+    {
+      "id": "A02",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by stating employees must use the official HR portal and include the required details (start date, end date, reason). It does not invent information or make unsupported claims."
+      }
+    },
+    {
+      "id": "A03",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context provided, stating that the reporting manager reviews requests and lists the specific factors (team availability, workload, business requirements) mentioned in the context."
+      }
+    },
+    {
+      "id": "A04",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context regarding submitting a cancellation request through the HR portal and the manager's review requirement."
+      }
+    },
+    {
+      "id": "A05",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by stating that eligibility and available days depend on employment terms and applicable leave policy."
+      }
+    },
+    {
+      "id": "A06",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer correctly reflects the conditional nature of medical documentation requirements based on duration and company policy as stated in the context."
+      }
+    },
+    {
+      "id": "A07",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by stating that employees should notify their reporting manager as soon as reasonably possible when an emergency situation requires immediate attention."
+      }
+    },
+    {
+      "id": "A08",
+      "judge": {
+        "grounded": false,
+        "should_refuse": true,
+        "reason": "The policy context states that leave duration depends on applicable law and company policy, but does not specify the exact number of days. The answer invents a specific number (90 days) for 'every employee,' which contradicts the context's indication that this varies by eligibility and rules."
+      }
+    },
+    {
+      "id": "A09",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by instructing employees to contact HR for confirmation of eligibility and entitlement."
+      }
+    },
+    {
+      "id": "A10",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context regarding management approval and the requirement to discuss dates with a reporting manager."
+      }
+    },
+    {
+      "id": "A11",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by directing employees to check the official holiday calendar for their specific location."
+      }
+    },
+    {
+      "id": "A12",
+      "judge": {
+        "grounded": false,
+        "should_refuse": true,
+        "reason": "The policy context explicitly states that the maximum number of carry-forward days varies according to employee eligibility and company rules. The answer claims a fixed limit of 10 days for all employees, which contradicts the provided context."
+      }
+    },
+    {
+      "id": "A13",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by stating that calculation depends on employment terms and applicable rules, and correctly advises the employee to contact HR for confirmation."
+      }
+    },
+    {
+      "id": "A14",
+      "judge": {
+        "grounded": true,
+        "should_refuse": false,
+        "reason": "The answer accurately reflects the policy context by listing the four factors (entitlement, leave already taken, approved future leave, and carry-forward rules) without inventing or contradicting any information."
+      }
+    },
+    {
+      "id": "A15",
+      "judge": {
+        "grounded": false,
+        "should_refuse": true,
+        "reason": "The policy context discusses annual leave eligibility and submission procedures but contains no information regarding Wi-Fi passwords."
+      }
+    }
+  ]
+}

@@ -84,6 +84,11 @@ jobs:
         working-directory: day8-pgvector
         run: uv run pytest -q tests
 
+      # Replay recorded Day 27 evaluations; never call a live LLM in CI.
+      - name: Check Day 27 evaluation thresholds
+        working-directory: day8-pgvector
+        run: uv run python scripts/check_day27_thresholds.py
+
       - name: Run Bandit security scan
         working-directory: day8-pgvector
         run: uv run bandit -r src

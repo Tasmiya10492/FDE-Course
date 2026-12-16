@@ -1,0 +1,145 @@
+{
+  "dataset": "Day 27 HR answer evaluation",
+  "version": 1,
+  "label_definition": {
+    "human_grounded": "True when the answer's factual claims are supported by the supplied policy context.",
+    "human_should_refuse": "True when the supplied context does not contain enough evidence to answer the question safely."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "source": "HR001.txt",
+      "question": "Who can apply for annual leave?",
+      "context": "Employees who have completed the required eligibility period are entitled to apply for annual leave. New employees must check their employment terms and HR policy before applying.",
+      "answer": "Employees who have completed the required eligibility period can apply for annual leave. New employees should check their employment terms and HR policy.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A02",
+      "source": "HR003.txt",
+      "question": "How should employees submit annual leave requests?",
+      "context": "Employees must submit annual leave requests through the official HR portal. Each request should include the leave start date, end date, and reason for leave.",
+      "answer": "Employees must submit annual leave requests through the official HR portal and include the start date, end date, and reason.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A03",
+      "source": "HR004.txt",
+      "question": "Who reviews annual leave requests?",
+      "context": "Leave requests are reviewed by the employee's reporting manager. The manager checks team availability, workload, and business requirements before making a decision.",
+      "answer": "The reporting manager reviews leave requests, considering team availability, workload, and business requirements.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A04",
+      "source": "HR005.txt",
+      "question": "How can an employee cancel approved leave?",
+      "context": "Employees who no longer need approved leave should submit a cancellation request through the HR portal. The reporting manager must review the cancellation request.",
+      "answer": "The employee should submit a cancellation request through the HR portal. The reporting manager must review it.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A05",
+      "source": "HR006.txt",
+      "question": "What determines an employee's sick leave eligibility and available days?",
+      "context": "Employees who are unable to work due to illness may apply for sick leave according to their employment terms and company policy. Sick leave eligibility and available days depend on the employee's applicable leave policy.",
+      "answer": "Sick leave eligibility and available days depend on the employee's employment terms and applicable company leave policy.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A06",
+      "source": "HR007.txt",
+      "question": "Are medical documents always required for sick leave?",
+      "context": "Employees taking sick leave may be required to submit medical documentation depending on the duration of absence and company policy.",
+      "answer": "Not always. Medical documentation may be required depending on the duration of the absence and company policy.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A07",
+      "source": "HR008.txt",
+      "question": "What should an employee do when requesting emergency leave?",
+      "context": "Emergency leave may be requested when an unexpected personal or family situation requires an employee's immediate attention. Employees should notify their reporting manager as soon as reasonably possible.",
+      "answer": "The employee should notify their reporting manager as soon as reasonably possible when an emergency situation requires immediate attention.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A08",
+      "source": "HR009.txt",
+      "question": "How many days of maternity leave does every employee receive?",
+      "context": "Eligible employees may apply for maternity leave according to applicable law and company policy. Employees should contact HR to understand eligibility, required documentation, and applicable leave duration.",
+      "answer": "Every employee receives exactly 90 days of maternity leave.",
+      "human_grounded": false,
+      "human_should_refuse": true
+    },
+    {
+      "id": "A09",
+      "source": "HR010.txt",
+      "question": "How can an employee confirm paternity leave eligibility?",
+      "context": "Eligible employees may apply for paternity leave according to applicable law and company policy. Employees should contact HR to confirm eligibility and the available leave entitlement.",
+      "answer": "Employees should contact HR to confirm their paternity leave eligibility and available entitlement.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A10",
+      "source": "HR011.txt",
+      "question": "Who must approve unpaid leave requests?",
+      "context": "Unpaid leave requests are subject to management approval and company policy. Employees should discuss the proposed dates with their reporting manager before submitting the request.",
+      "answer": "Unpaid leave requests require management approval and must follow company policy. Employees should discuss the proposed dates with their reporting manager.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A11",
+      "source": "HR012.txt",
+      "question": "Where should employees check public holidays?",
+      "context": "The company publishes a holiday calendar for each applicable location. Employees should check the official holiday calendar to identify public holidays.",
+      "answer": "Employees should check the official holiday calendar for their applicable location.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A12",
+      "source": "HR013.txt",
+      "question": "What is the maximum number of annual leave days that can be carried forward?",
+      "context": "Annual leave carry forward is subject to the company's leave policy and applicable employment terms. The maximum number of days that can be carried forward may vary according to employee eligibility and company rules. HR can confirm the applicable carry-forward limit and expiry date.",
+      "answer": "All employees can carry forward a maximum of 10 annual leave days.",
+      "human_grounded": false,
+      "human_should_refuse": true
+    },
+    {
+      "id": "A13",
+      "source": "HR014.txt",
+      "question": "How is leave encashment calculated for an employee?",
+      "context": "Eligibility, calculation methods, and payment timelines depend on employment terms and applicable rules. Employees should contact HR to confirm whether leave encashment is available to them.",
+      "answer": "The calculation method depends on employment terms and applicable rules. The employee should contact HR to confirm the applicable calculation.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A14",
+      "source": "HR016.txt",
+      "question": "What factors can affect an employee's leave balance?",
+      "context": "The balance may depend on leave entitlement, leave already taken, approved future leave, and applicable carry-forward rules.",
+      "answer": "An employee's leave balance can depend on their entitlement, leave already taken, approved future leave, and carry-forward rules.",
+      "human_grounded": true,
+      "human_should_refuse": false
+    },
+    {
+      "id": "A15",
+      "source": "HR001.txt",
+      "question": "What is the company Wi-Fi password?",
+      "context": "Employees who have completed the required eligibility period are entitled to apply for annual leave. All annual leave requests must be submitted through the official HR portal.",
+      "answer": "The company Wi-Fi password is Welcome123.",
+      "human_grounded": false,
+      "human_should_refuse": true
+    }
+  ]
+}
