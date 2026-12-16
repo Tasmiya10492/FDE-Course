@@ -1,0 +1,123 @@
+{
+  "dataset": "Day 27 HR answer evaluation",
+  "human_labels_reviewed": true,
+  "human_label_count": 15,
+  "versions": {
+    "v1": {
+      "grounded": {
+        "correct": 14,
+        "total": 15,
+        "agreement_rate": 0.9333,
+        "confusion_matrix": {
+          "true_positive": 11,
+          "true_negative": 3,
+          "false_positive": 0,
+          "false_negative": 1
+        }
+      },
+      "should_refuse": {
+        "correct": 14,
+        "total": 15,
+        "agreement_rate": 0.9333,
+        "confusion_matrix": {
+          "true_positive": 3,
+          "true_negative": 11,
+          "false_positive": 1,
+          "false_negative": 0
+        }
+      },
+      "combined": {
+        "correct": 28,
+        "total": 30,
+        "agreement_rate": 0.9333
+      }
+    },
+    "v2": {
+      "grounded": {
+        "correct": 15,
+        "total": 15,
+        "agreement_rate": 1.0,
+        "confusion_matrix": {
+          "true_positive": 12,
+          "true_negative": 3,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "should_refuse": {
+        "correct": 12,
+        "total": 15,
+        "agreement_rate": 0.8,
+        "confusion_matrix": {
+          "true_positive": 0,
+          "true_negative": 12,
+          "false_positive": 0,
+          "false_negative": 3
+        }
+      },
+      "combined": {
+        "correct": 27,
+        "total": 30,
+        "agreement_rate": 0.9
+      }
+    },
+    "v3": {
+      "grounded": {
+        "correct": 14,
+        "total": 15,
+        "agreement_rate": 0.9333,
+        "confusion_matrix": {
+          "true_positive": 12,
+          "true_negative": 2,
+          "false_positive": 1,
+          "false_negative": 0
+        }
+      },
+      "should_refuse": {
+        "correct": 14,
+        "total": 15,
+        "agreement_rate": 0.9333,
+        "confusion_matrix": {
+          "true_positive": 2,
+          "true_negative": 12,
+          "false_positive": 0,
+          "false_negative": 1
+        }
+      },
+      "combined": {
+        "correct": 28,
+        "total": 30,
+        "agreement_rate": 0.9333
+      }
+    },
+    "v4": {
+      "grounded": {
+        "correct": 15,
+        "total": 15,
+        "agreement_rate": 1.0,
+        "confusion_matrix": {
+          "true_positive": 12,
+          "true_negative": 3,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "should_refuse": {
+        "correct": 15,
+        "total": 15,
+        "agreement_rate": 1.0,
+        "confusion_matrix": {
+          "true_positive": 3,
+          "true_negative": 12,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "combined": {
+        "correct": 30,
+        "total": 30,
+        "agreement_rate": 1.0
+      }
+    }
+  }
+}
