@@ -22,9 +22,11 @@ from starlette.concurrency import run_in_threadpool
 from starlette.middleware.sessions import SessionMiddleware
 
 from src.auth_routes import router as auth_router
+from src.circuit_breaker import CircuitOpenError
 from src.config import PROJECT_ROOT, get_settings
 from src.database import check_connection
 from src.entra_routes import router as entra_router
+from src.kill_switch import AIExecutionDisabledError
 from src.pii_guard import redact_pii
 from src.rag_service import ask
 from src.record_routes import router as record_router
@@ -522,6 +524,16 @@ async def ask_from_ui(request: Request):
             limit=5,
         )
 
+    except AIExecutionDisabledError, CircuitOpenError:
+        return templates.TemplateResponse(
+            request=request,
+            name="partials/error.html",
+            context={
+                "message": "The assistant is temporarily unavailable. Please try again later."
+            },
+            status_code=503,
+        )
+
     except ValueError as exc:
         return templates.TemplateResponse(
             request=request,
@@ -647,5 +659,9 @@ def ask_policy_question(
             limit=request.limit,
         )
         return result
+    except AIExecutionDisabledError, CircuitOpenError:
+        raise HTTPException(
+            status_code=503, detail="The assistant is temporarily unavailable."
+        ) from None
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from None
