@@ -7,6 +7,7 @@ from pathlib import Path
 import yaml
 
 from src.database import get_connection
+from src.document_sanitizer import remove_hidden_html
 from src.embeddings import generate_embedding
 
 
@@ -305,7 +306,7 @@ def _parse_markdown_document(
     allowed_roles = _parse_markdown_roles(metadata["allowed_roles"], file_path)
     updated = _parse_markdown_date(metadata["updated"], file_path)
 
-    body = "\\n".join(lines[closing_index + 1 :]).strip()
+    body = "\n".join(lines[closing_index + 1 :]).strip()
     if not body:
         raise ValueError(f"Document body is empty in {file_path.name}")
 
@@ -426,7 +427,8 @@ def ingest_markdown_directory(
         if any(not role for role in allowed_roles):
             raise ValueError(f"Empty allowed role found in {file_path.name}")
 
-        chunks = chunker(body)
+        clean_body = remove_hidden_html(body)
+        chunks = chunker(clean_body)
 
         if not chunks:
             raise ValueError(f"No searchable text found in {file_path.name}")
