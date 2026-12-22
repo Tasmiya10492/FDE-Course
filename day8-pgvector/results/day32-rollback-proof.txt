@@ -1,0 +1,20 @@
+Day 32 - Kubernetes Rollout and Rollback Proof
+
+1. Initial deployment:
+   Image: fde-hr:day32-v1
+   Status: 1/1 Running
+
+2. Updated deployment:
+   Image: fde-hr:day32-v2
+   Status: 1/1 Running
+   Rollout: Successfully rolled out
+
+3. Rollback:
+   Command: kubectl rollout undo deployment/hr-assistant
+   Restored image: fde-hr:day32-v1
+   Pod status: 1/1 Running
+   Restarts: 0
+   Deployment available: 1/1
+   Rollout: Successfully rolled out
+
+Result: Kubernetes image rollout and rollback verified successfully.

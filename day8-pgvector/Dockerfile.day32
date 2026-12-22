@@ -1,0 +1,26 @@
+FROM python:3.14-slim
+
+# Install uv for dependency management.
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+
+WORKDIR /app
+
+# Install project dependencies from pyproject.toml.
+COPY pyproject.toml ./
+RUN uv sync --no-dev --no-install-project
+
+# Copy the current application and its required resources.
+COPY src/ ./src/
+COPY data/ ./data/
+COPY static/ ./static/
+COPY templates/ ./templates/
+
+# Run the application as a non-root user.
+RUN useradd --create-home appuser \
+    && chown -R appuser:appuser /app
+
+USER appuser
+
+EXPOSE 8000
+
+CMD ["uv", "run", "--no-sync", "uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000"]
