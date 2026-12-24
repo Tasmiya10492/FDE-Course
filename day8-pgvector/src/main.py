@@ -30,6 +30,7 @@ from src.kill_switch import AIExecutionDisabledError
 from src.pii_guard import redact_pii
 from src.rag_service import ask
 from src.record_routes import router as record_router
+from src.tracing import configure_tracing, tracer
 from src.upload_routes import router as upload_router
 
 MAX_REQUEST_BODY_BYTES = 2 * 1024 * 1024
@@ -258,6 +259,8 @@ app = FastAPI(
     docs_url="/docs" if settings.docs_enabled else None,
     redoc_url="/redoc" if settings.docs_enabled else None,
 )
+
+configure_tracing()
 
 app.add_middleware(
     RequestSizeLimitMiddleware,
@@ -651,17 +654,25 @@ def ask_policy_question(
 ):
     tenant_id, user_roles = identity
 
-    try:
-        result = ask(
-            question=request.question,
-            tenant_id=tenant_id,
-            user_roles=user_roles,
-            limit=request.limit,
-        )
-        return result
-    except AIExecutionDisabledError, CircuitOpenError:
-        raise HTTPException(
-            status_code=503, detail="The assistant is temporarily unavailable."
-        ) from None
-    except ValueError as exc:
-        raise HTTPException(status_code=400, detail=str(exc)) from None
+    with tracer.start_as_current_span("POST /ask") as span:
+        span.set_attribute("http.request.method", "POST")
+        span.set_attribute("http.route", "/ask")
+        span.set_attribute("request.id", request_id_context.get())
+
+        try:
+            result = ask(
+                question=request.question,
+                tenant_id=tenant_id,
+                user_roles=user_roles,
+                limit=request.limit,
+            )
+            span.set_attribute("http.response.status_code", 200)
+            return result
+        except AIExecutionDisabledError, CircuitOpenError:
+            span.set_attribute("http.response.status_code", 503)
+            raise HTTPException(
+                status_code=503, detail="The assistant is temporarily unavailable."
+            ) from None
+        except ValueError as exc:
+            span.set_attribute("http.response.status_code", 400)
+            raise HTTPException(status_code=400, detail=str(exc)) from None
