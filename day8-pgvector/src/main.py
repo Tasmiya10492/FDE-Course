@@ -666,7 +666,7 @@ def health():
 @app.post("/ask", response_model=AskResponse)
 def ask_policy_question(
     request: AskRequest,
-    identity: tuple[str, list[str]] = Depends(get_api_identity),
+    identity: tuple[str, list[str], str] = Depends(get_api_identity),
 ):
     tenant_id, user_roles, caller_id = identity
 
