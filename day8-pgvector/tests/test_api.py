@@ -1,9 +1,10 @@
 """Tests for the FastAPI application."""
 
 from types import SimpleNamespace
-from unittest.mock import patch
+from unittest.mock import ANY, patch
 
 from fastapi.testclient import TestClient
+from src.budget_manager import BudgetExceededError
 from src.main import app
 
 client = TestClient(app, raise_server_exceptions=False)
@@ -133,8 +134,31 @@ def test_ask_employee_success():
         tenant_id="tenant_a",
         user_roles=["Employee"],
         limit=5,
+        user_id=ANY,
     )
     assert response.headers.get("X-Request-ID")
+
+
+def test_ask_budget_exceeded_returns_429():
+    with (
+        patch("src.main.get_settings", return_value=configured_settings()),
+        patch(
+            "src.main.ask",
+            side_effect=BudgetExceededError("Daily token budget exceeded."),
+        ),
+    ):
+        response = client.post(
+            "/ask",
+            headers={"X-API-Key": EMPLOYEE_TEST_KEY},
+            json={
+                "question": "What factors determine annual leave?",
+                "limit": 5,
+            },
+        )
+
+    assert response.status_code == 429
+    assert response.json()["error"]["code"] == "HTTP_ERROR"
+    assert "daily AI usage budget" in response.json()["error"]["message"]
 
 
 def test_ask_hr_success():
@@ -154,6 +178,7 @@ def test_ask_hr_success():
         tenant_id="tenant_a",
         user_roles=["HR"],
         limit=5,
+        user_id=ANY,
     )
 
 

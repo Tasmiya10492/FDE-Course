@@ -11,6 +11,11 @@ from opentelemetry.sdk.trace.export import BatchSpanProcessor
 
 def configure_tracing() -> None:
     """Configure the application tracer and Jaeger OTLP exporter."""
+    enabled = os.getenv("OTEL_ENABLED", "true").strip().lower()
+
+    if enabled not in {"1", "true", "yes", "on"}:
+        return
+
     provider = TracerProvider(resource=Resource.create({SERVICE_NAME: "hr-policy-assistant"}))
 
     exporter = OTLPSpanExporter(

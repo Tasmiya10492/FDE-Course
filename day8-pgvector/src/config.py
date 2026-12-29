@@ -74,6 +74,10 @@ class Settings(BaseSettings):
     ollama_host: str = "http://localhost:11434"
     ollama_model: str = "nomic-embed-text:latest"
     ollama_chat_model: str = "qwen3.5:2b"
+    ollama_simple_chat_model: str = "qwen2.5:0.5b"
+    ollama_fallback_chat_model: str = ""
+    daily_model_cost_limit: str = "1.00"
+    daily_model_token_limit: int = 100000
 
     # Controls whether interactive API documentation is enabled.
     environment: Literal["development", "test", "production"] = "development"

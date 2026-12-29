@@ -1,5 +1,9 @@
 """Shared pytest fixtures for isolated database tests."""
 
+import os
+
+os.environ.setdefault("OTEL_ENABLED", "false")
+
 import pytest
 from src.database import get_connection
 

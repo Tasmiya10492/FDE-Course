@@ -1,5 +1,6 @@
 """FastAPI application for the HR policy RAG assistant."""
 
+import hashlib
 import json
 import logging
 import secrets
@@ -22,6 +23,7 @@ from starlette.concurrency import run_in_threadpool
 from starlette.middleware.sessions import SessionMiddleware
 
 from src.auth_routes import router as auth_router
+from src.budget_manager import BudgetExceededError
 from src.circuit_breaker import CircuitOpenError
 from src.config import PROJECT_ROOT, get_settings
 from src.database import check_connection
@@ -433,7 +435,7 @@ class AskResponse(BaseModel):
 
 def get_api_identity(
     api_key: str | None = Header(default=None, alias="X-API-Key"),
-) -> tuple[str, list[str]]:
+) -> tuple[str, list[str], str]:
     settings = get_settings()
 
     employee_key = settings.employee_api_key
@@ -449,10 +451,12 @@ def get_api_identity(
     provided_key = api_key or ""
 
     if secrets.compare_digest(provided_key, employee_key):
-        return "tenant_a", ["Employee"]
+        caller_id = hashlib.sha256(provided_key.encode()).hexdigest()[:16]
+        return "tenant_a", ["Employee"], "api:" + caller_id
 
     if secrets.compare_digest(provided_key, hr_key):
-        return "tenant_a", ["HR"]
+        caller_id = hashlib.sha256(provided_key.encode()).hexdigest()[:16]
+        return "tenant_a", ["HR"], "api:" + caller_id
 
     raise HTTPException(
         status_code=401,
@@ -525,6 +529,18 @@ async def ask_from_ui(request: Request):
             tenant_id="tenant_a",
             user_roles=["Employee"],
             limit=5,
+        )
+
+    except BudgetExceededError:
+        return templates.TemplateResponse(
+            request=request,
+            name="partials/error.html",
+            context={
+                "message": (
+                    "Your daily AI usage budget has been reached. Please try again tomorrow."
+                )
+            },
+            status_code=429,
         )
 
     except AIExecutionDisabledError, CircuitOpenError:
@@ -652,7 +668,7 @@ def ask_policy_question(
     request: AskRequest,
     identity: tuple[str, list[str]] = Depends(get_api_identity),
 ):
-    tenant_id, user_roles = identity
+    tenant_id, user_roles, caller_id = identity
 
     with tracer.start_as_current_span("POST /ask") as span:
         span.set_attribute("http.request.method", "POST")
@@ -665,9 +681,16 @@ def ask_policy_question(
                 tenant_id=tenant_id,
                 user_roles=user_roles,
                 limit=request.limit,
+                user_id=caller_id,
             )
             span.set_attribute("http.response.status_code", 200)
             return result
+        except BudgetExceededError:
+            span.set_attribute("http.response.status_code", 429)
+            raise HTTPException(
+                status_code=429,
+                detail="Your daily AI usage budget has been reached. Please try again tomorrow.",
+            ) from None
         except AIExecutionDisabledError, CircuitOpenError:
             span.set_attribute("http.response.status_code", 503)
             raise HTTPException(

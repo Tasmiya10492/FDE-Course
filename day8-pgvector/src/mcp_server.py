@@ -1,5 +1,6 @@
 """Local MCP server for the Knowledge Assistant and support tickets."""
 
+import hashlib
 import json
 import logging
 import os
@@ -33,7 +34,7 @@ _pending_tickets: dict[str, tuple[float, dict]] = {}
 _pending_lock = threading.Lock()
 
 
-def get_caller_identity() -> tuple[str, list[str]]:
+def get_caller_identity() -> tuple[str, list[str], str]:
     """Authenticate the local MCP process using its configured API key."""
 
     settings = get_settings()
@@ -46,10 +47,12 @@ def get_caller_identity() -> tuple[str, list[str]]:
         raise PermissionError("API authentication is not configured.")
 
     if provided_key and secrets.compare_digest(provided_key, employee_key):
-        return "tenant_a", ["Employee"]
+        caller_id = hashlib.sha256(provided_key.encode()).hexdigest()[:16]
+        return "tenant_a", ["Employee"], "mcp:" + caller_id
 
     if provided_key and secrets.compare_digest(provided_key, hr_key):
-        return "tenant_a", ["HR"]
+        caller_id = hashlib.sha256(provided_key.encode()).hexdigest()[:16]
+        return "tenant_a", ["HR"], "mcp:" + caller_id
 
     raise PermissionError("Invalid or missing MCP API key.")
 
@@ -92,7 +95,7 @@ def search_hr_policies(question: str, limit: int = 5) -> dict:
     """
 
     try:
-        tenant_id, user_roles = get_caller_identity()
+        tenant_id, user_roles, caller_id = get_caller_identity()
     except PermissionError as exc:
         return {"error": str(exc)}
 
@@ -110,6 +113,7 @@ def search_hr_policies(question: str, limit: int = 5) -> dict:
             tenant_id=tenant_id,
             user_roles=user_roles,
             limit=limit,
+            user_id=caller_id,
         )
     except ValueError as exc:
         return {"error": str(exc)}
@@ -136,7 +140,7 @@ def prepare_ticket(
     """
 
     try:
-        tenant_id, user_roles = get_caller_identity()
+        tenant_id, user_roles, caller_id = get_caller_identity()
         ticket = validate_ticket(subject, description, requester_email)
     except (PermissionError, ValueError) as exc:
         return {"error": str(exc)}
@@ -160,7 +164,7 @@ def prepare_ticket(
             {
                 **ticket,
                 "created_by_role": user_roles[0],
-                "_caller_identity": (tenant_id, tuple(user_roles)),
+                "_caller_identity": (tenant_id, tuple(user_roles), caller_id),
             },
         )
 
@@ -189,11 +193,11 @@ def confirm_create_ticket(
     """
 
     try:
-        tenant_id, user_roles = get_caller_identity()
+        tenant_id, user_roles, caller_id = get_caller_identity()
     except PermissionError as exc:
         return {"error": str(exc)}
 
-    caller_identity = (tenant_id, tuple(user_roles))
+    caller_identity = (tenant_id, tuple(user_roles), caller_id)
 
     if confirmation_phrase != "I APPROVE THIS TICKET":
         return {"error": "Explicit confirmation phrase does not match."}
